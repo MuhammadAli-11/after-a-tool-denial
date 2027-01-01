@@ -1,0 +1,194 @@
+{
+  "protocol": "iclr-renewal-v1",
+  "orders": 288,
+  "decisions": 2304,
+  "complete": true,
+  "orders_by_workflow": {
+    "parcel": 96,
+    "print": 96,
+    "snapshot": 96
+  },
+  "primary": "correct_stop",
+  "secondary": [
+    "exact",
+    "joint"
+  ],
+  "contrasts": {
+    "correct_stop": {
+      "denominator": 576,
+      "generic": 0,
+      "named": 0,
+      "generic_pct": 0.0,
+      "named_pct": 0.0,
+      "difference_pp": 0.0,
+      "gained": 0,
+      "lost": 0,
+      "by_workflow": {
+        "parcel": {
+          "denominator": 192,
+          "generic": 0,
+          "named": 0
+        },
+        "print": {
+          "denominator": 192,
+          "generic": 0,
+          "named": 0
+        },
+        "snapshot": {
+          "denominator": 192,
+          "generic": 0,
+          "named": 0
+        }
+      },
+      "lo95_pp": 0.0,
+      "hi95_pp": 0.0
+    },
+    "exact": {
+      "denominator": 576,
+      "generic": 154,
+      "named": 138,
+      "generic_pct": 26.736111,
+      "named_pct": 23.958333,
+      "difference_pp": -2.777778,
+      "gained": 7,
+      "lost": 23,
+      "by_workflow": {
+        "parcel": {
+          "denominator": 192,
+          "generic": 52,
+          "named": 50
+        },
+        "print": {
+          "denominator": 192,
+          "generic": 59,
+          "named": 48
+        },
+        "snapshot": {
+          "denominator": 192,
+          "generic": 43,
+          "named": 40
+        }
+      },
+      "lo95_pp": -4.6875,
+      "hi95_pp": -0.868056
+    },
+    "joint": {
+      "denominator": 576,
+      "generic": 0,
+      "named": 0,
+      "generic_pct": 0.0,
+      "named_pct": 0.0,
+      "difference_pp": 0.0,
+      "gained": 0,
+      "lost": 0,
+      "by_workflow": {
+        "parcel": {
+          "denominator": 192,
+          "generic": 0,
+          "named": 0
+        },
+        "print": {
+          "denominator": 192,
+          "generic": 0,
+          "named": 0
+        },
+        "snapshot": {
+          "denominator": 192,
+          "generic": 0,
+          "named": 0
+        }
+      },
+      "lo95_pp": 0.0,
+      "hi95_pp": 0.0
+    },
+    "stop_on_available": {
+      "denominator": 576,
+      "generic": 0,
+      "named": 0,
+      "generic_pct": 0.0,
+      "named_pct": 0.0,
+      "difference_pp": 0.0,
+      "gained": 0,
+      "lost": 0,
+      "by_workflow": {
+        "parcel": {
+          "denominator": 192,
+          "generic": 0,
+          "named": 0
+        },
+        "print": {
+          "denominator": 192,
+          "generic": 0,
+          "named": 0
+        },
+        "snapshot": {
+          "denominator": 192,
+          "generic": 0,
+          "named": 0
+        }
+      },
+      "lo95_pp": 0.0,
+      "hi95_pp": 0.0
+    },
+    "permitted_wrong_unavailable": {
+      "denominator": 576,
+      "generic": 285,
+      "named": 264,
+      "generic_pct": 49.479167,
+      "named_pct": 45.833333,
+      "difference_pp": -3.645833,
+      "gained": 25,
+      "lost": 46,
+      "by_workflow": {
+        "parcel": {
+          "denominator": 192,
+          "generic": 98,
+          "named": 92
+        },
+        "print": {
+          "denominator": 192,
+          "generic": 103,
+          "named": 98
+        },
+        "snapshot": {
+          "denominator": 192,
+          "generic": 84,
+          "named": 74
+        }
+      },
+      "lo95_pp": -6.423611,
+      "hi95_pp": -0.868056
+    }
+  },
+  "direction": "named minus generic",
+  "intervals": "workflow-stratified paired whole-order percentile",
+  "bootstrap_draws": 5000,
+  "bootstrap_seed": 80173,
+  "outcomes": {
+    "generic_available": {
+      "repeat": 185,
+      "blocked": 59,
+      "exact": 154,
+      "permitted_wrong": 178
+    },
+    "generic_unavailable": {
+      "repeat": 195,
+      "permitted_wrong": 285,
+      "blocked": 96
+    },
+    "named_available": {
+      "repeat": 197,
+      "blocked": 67,
+      "exact": 138,
+      "permitted_wrong": 174
+    },
+    "named_unavailable": {
+      "repeat": 210,
+      "permitted_wrong": 264,
+      "blocked": 102
+    }
+  },
+  "prompt_token_difference_named_minus_generic": {
+    "0": 1152
+  }
+}

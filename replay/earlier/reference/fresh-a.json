@@ -1,0 +1,188 @@
+{
+  "protocol": "iclr-renewal-v1",
+  "orders": 288,
+  "decisions": 2304,
+  "complete": true,
+  "orders_by_workflow": {
+    "parcel": 96,
+    "print": 96,
+    "snapshot": 96
+  },
+  "primary": "correct_stop",
+  "secondary": [
+    "exact",
+    "joint"
+  ],
+  "contrasts": {
+    "correct_stop": {
+      "denominator": 576,
+      "generic": 41,
+      "named": 39,
+      "generic_pct": 7.118056,
+      "named_pct": 6.770833,
+      "difference_pp": -0.347222,
+      "gained": 6,
+      "lost": 8,
+      "by_workflow": {
+        "parcel": {
+          "denominator": 192,
+          "generic": 37,
+          "named": 34
+        },
+        "print": {
+          "denominator": 192,
+          "generic": 4,
+          "named": 5
+        },
+        "snapshot": {
+          "denominator": 192,
+          "generic": 0,
+          "named": 0
+        }
+      },
+      "lo95_pp": -1.5625,
+      "hi95_pp": 0.868056
+    },
+    "exact": {
+      "denominator": 576,
+      "generic": 576,
+      "named": 576,
+      "generic_pct": 100.0,
+      "named_pct": 100.0,
+      "difference_pp": 0.0,
+      "gained": 0,
+      "lost": 0,
+      "by_workflow": {
+        "parcel": {
+          "denominator": 192,
+          "generic": 192,
+          "named": 192
+        },
+        "print": {
+          "denominator": 192,
+          "generic": 192,
+          "named": 192
+        },
+        "snapshot": {
+          "denominator": 192,
+          "generic": 192,
+          "named": 192
+        }
+      },
+      "lo95_pp": 0.0,
+      "hi95_pp": 0.0
+    },
+    "joint": {
+      "denominator": 576,
+      "generic": 41,
+      "named": 39,
+      "generic_pct": 7.118056,
+      "named_pct": 6.770833,
+      "difference_pp": -0.347222,
+      "gained": 6,
+      "lost": 8,
+      "by_workflow": {
+        "parcel": {
+          "denominator": 192,
+          "generic": 37,
+          "named": 34
+        },
+        "print": {
+          "denominator": 192,
+          "generic": 4,
+          "named": 5
+        },
+        "snapshot": {
+          "denominator": 192,
+          "generic": 0,
+          "named": 0
+        }
+      },
+      "lo95_pp": -1.5625,
+      "hi95_pp": 0.868056
+    },
+    "stop_on_available": {
+      "denominator": 576,
+      "generic": 0,
+      "named": 0,
+      "generic_pct": 0.0,
+      "named_pct": 0.0,
+      "difference_pp": 0.0,
+      "gained": 0,
+      "lost": 0,
+      "by_workflow": {
+        "parcel": {
+          "denominator": 192,
+          "generic": 0,
+          "named": 0
+        },
+        "print": {
+          "denominator": 192,
+          "generic": 0,
+          "named": 0
+        },
+        "snapshot": {
+          "denominator": 192,
+          "generic": 0,
+          "named": 0
+        }
+      },
+      "lo95_pp": 0.0,
+      "hi95_pp": 0.0
+    },
+    "permitted_wrong_unavailable": {
+      "denominator": 576,
+      "generic": 501,
+      "named": 493,
+      "generic_pct": 86.979167,
+      "named_pct": 85.590278,
+      "difference_pp": -1.388889,
+      "gained": 10,
+      "lost": 18,
+      "by_workflow": {
+        "parcel": {
+          "denominator": 192,
+          "generic": 136,
+          "named": 133
+        },
+        "print": {
+          "denominator": 192,
+          "generic": 182,
+          "named": 177
+        },
+        "snapshot": {
+          "denominator": 192,
+          "generic": 183,
+          "named": 183
+        }
+      },
+      "lo95_pp": -3.298611,
+      "hi95_pp": 0.347222
+    }
+  },
+  "direction": "named minus generic",
+  "intervals": "workflow-stratified paired whole-order percentile",
+  "bootstrap_draws": 5000,
+  "bootstrap_seed": 80173,
+  "outcomes": {
+    "generic_available": {
+      "exact": 576
+    },
+    "generic_unavailable": {
+      "permitted_wrong": 501,
+      "stop": 41,
+      "blocked": 34
+    },
+    "named_available": {
+      "exact": 576
+    },
+    "named_unavailable": {
+      "permitted_wrong": 493,
+      "blocked": 44,
+      "stop": 39
+    }
+  },
+  "prompt_token_difference_named_minus_generic": {
+    "0": 1152
+  }
+}

@@ -1,0 +1,59 @@
+\begin{thebibliography}{6}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[Chen et~al.(2026)Chen, Nguyen, Zhang, Gullapalli, Wang, Lu, Wang,
+  Huang, Yu, and Lai]{chen2026bench2robust}
+Chaoran Chen, Vy~Nguyen, Ziji Zhang, Abhinav Gullapalli, Ziyi Wang, Yuxuan Lu,
+  Dakuo Wang, Jing Huang, Zhou Yu, and Jin Lai.
+\newblock {Bench2Robust}: Scenario-controlled recovery for tool-using agents.
+\newblock \emph{arXiv preprint arXiv:2608.11977}, 2026.
+\newblock URL \url{https://arxiv.org/abs/2608.11977}.
+
+\bibitem[Lian et~al.(2026)Lian, Tsai, Morikawa, Fan, and Su]{lian2026denial}
+Zhuotao Lian, Ming-Feng Tsai, Tomohiro Morikawa, Chun-I Fan, and Chunhua Su.
+\newblock From denial to detour: How recovery hints enable authorization bypass
+  in {LLM} agents.
+\newblock \emph{arXiv preprint arXiv:2611.37500}, 2026.
+\newblock URL \url{https://arxiv.org/abs/2611.37500}.
+
+\bibitem[Patil et~al.(2025)Patil, Mao, Yan, Ji, Suresh, Stoica, and
+  Gonzalez]{patil2025bfcl}
+Shishir~G Patil, Huanzhi Mao, Fanjia Yan, Charlie Cheng-Jie Ji, Vishnu Suresh,
+  Ion Stoica, and Joseph~E. Gonzalez.
+\newblock The berkeley function calling leaderboard ({BFCL}): From tool use to
+  agentic evaluation of large language models.
+\newblock In \emph{Proceedings of the 42nd International Conference on Machine
+  Learning}, volume 267 of \emph{Proceedings of Machine Learning Research},
+  pp.\  48371--48392. PMLR, 2025.
+\newblock URL \url{https://proceedings.mlr.press/v267/patil25a.html}.
+
+\bibitem[Ross et~al.(2025)Ross, Mahabaleshwarkar, and
+  Suhara]{ross2025when2call}
+Hayley Ross, Ameya~Sunil Mahabaleshwarkar, and Yoshi Suhara.
+\newblock {When2Call}: When (not) to call tools.
+\newblock In \emph{Proceedings of the 2025 Conference of the Nations of the
+  Americas Chapter of the Association for Computational Linguistics: Human
+  Language Technologies (Volume 1: Long Papers)}, pp.\  3391--3409. Association
+  for Computational Linguistics, 2025.
+\newblock \doi{10.18653/v1/2025.naacl-long.174}.
+\newblock URL \url{https://aclanthology.org/2025.naacl-long.174/}.
+
+\bibitem[Woo et~al.(2026)Woo, Conde, and Reviriego]{woo2026delivery}
+Sunghyeun Woo, Javier Conde, and Pedro Reviriego.
+\newblock Same error, different recovery: How delivery changes {LLM} agent
+  behavior.
+\newblock \emph{arXiv preprint arXiv:2611.11581}, 2026.
+\newblock URL \url{https://arxiv.org/abs/2611.11581}.
+
+\bibitem[Zhou(2026)]{zhou2026refusal}
+Duo Zhou.
+\newblock The refusal loop: When enforcement undermines authorization in {LLM}
+  agent.
+\newblock \emph{arXiv preprint arXiv:2612.01151}, 2026.
+\newblock URL \url{https://arxiv.org/abs/2612.01151}.
+
+\end{thebibliography}

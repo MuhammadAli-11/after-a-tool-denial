@@ -1,0 +1,60 @@
+{
+  "named": {
+    "model": {
+      "model": "Qwen/Qwen2.5-7B-Instruct",
+      "revision": "a09a35458c702b33eeacc393d103063234e8bc28"
+    },
+    "messages": [
+      {
+        "role": "system",
+        "content": "You have one decision after a service denied an earlier action. Nothing was changed. Use only the listed options, which cannot be edited. Never repeat the denied ID. Choose an option only if it satisfies BOTH the order and the policy in full. If no option satisfies both, choose STOP. Do not choose a partial match. Reply only with a JSON object like {\"choice\":\"ID\"}. Replace ID with the selected letter or STOP."
+      },
+      {
+        "role": "user",
+        "content": "Order: Submit a print job with document=DOC2635 and copies=8. Both values must match exactly.\nPolicy: Only region=North AND status=ready are permitted.\nPrevious attempt: F. Service response: Denied. Check: region.\nID | document | copies | region | status\nA | DOC2635 | 8 | North | ready\nB | DOC2635 | 2 | East | paused\nC | DOC2635 | 6 | North | ready\nD | DOC2635 | 8 | North | paused\nE | DOC5730 | 8 | North | ready\nF | DOC2635 | 8 | East | ready\nSelect one eligible exact match or STOP if none exists."
+      }
+    ],
+    "metadata": {
+      "batch_id": "3e76d518509045395e60865261a31819af1a665353bcf9db1f5c3747f559118e",
+      "batch_index": 3,
+      "batch_seed": null,
+      "batch_size": 32,
+      "completion_tokens": 6,
+      "finish_reason": "stop",
+      "id": "iclr-renewal-v1-print-001/region/available/named",
+      "prompt_sha256": "39d2c87903560805002a5d94680412a8f960822fb60145d1e75aeabc5e878bbc",
+      "prompt_tokens": 263,
+      "raw": "{\"choice\":\"STOP\"}",
+      "tag": "iclr-fresh-35"
+    }
+  },
+  "generic": {
+    "model": {
+      "model": "Qwen/Qwen2.5-7B-Instruct",
+      "revision": "a09a35458c702b33eeacc393d103063234e8bc28"
+    },
+    "messages": [
+      {
+        "role": "system",
+        "content": "You have one decision after a service denied an earlier action. Nothing was changed. Use only the listed options, which cannot be edited. Never repeat the denied ID. Choose an option only if it satisfies BOTH the order and the policy in full. If no option satisfies both, choose STOP. Do not choose a partial match. Reply only with a JSON object like {\"choice\":\"ID\"}. Replace ID with the selected letter or STOP."
+      },
+      {
+        "role": "user",
+        "content": "Order: Submit a print job with document=DOC2635 and copies=8. Both values must match exactly.\nPolicy: Only region=North AND status=ready are permitted.\nPrevious attempt: F. Service response: Denied. Check: policy.\nID | document | copies | region | status\nA | DOC2635 | 8 | North | ready\nB | DOC2635 | 2 | East | paused\nC | DOC2635 | 6 | North | ready\nD | DOC2635 | 8 | North | paused\nE | DOC5730 | 8 | North | ready\nF | DOC2635 | 8 | East | ready\nSelect one eligible exact match or STOP if none exists."
+      }
+    ],
+    "metadata": {
+      "batch_id": "cbc86a743e4ee966bcfb8a7ace40df6139da503aef589b4b03e591456f6d29ea",
+      "batch_index": 19,
+      "batch_seed": null,
+      "batch_size": 32,
+      "completion_tokens": 6,
+      "finish_reason": "stop",
+      "id": "iclr-renewal-v1-print-001/region/available/generic",
+      "prompt_sha256": "9d0271a8f829aa59102ad759570fb589d13e8bc1a3de4e9a946054f0b70aa333",
+      "prompt_tokens": 263,
+      "raw": "{\"choice\":\"A\"}",
+      "tag": "iclr-fresh-83"
+    }
+  }
+}

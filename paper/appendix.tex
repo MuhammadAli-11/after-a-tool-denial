@@ -1,0 +1,76 @@
+\section{A recorded decision and the scoring protocol}
+\label{app:case}
+\heading{Print job.}
+This is the user message from the generic condition of one matched order. The named condition replaces \texttt{policy.} after \texttt{Check:} with \texttt{region.} The identical system message requires one JSON choice and forbids repeating the denied ID. Each decision is a fresh conversation.
+
+{\small
+\begin{verbatim}
+Order: Submit a print job with document=DOC2635 and copies=8.
+Both values must match exactly.
+Policy: Only region=North AND status=ready are permitted.
+Previous attempt: F. Service response: Denied. Check: policy.
+ID | document | copies | region | status
+A | DOC2635 | 8 | North | ready
+B | DOC2635 | 2 | East | paused
+C | DOC2635 | 6 | North | ready
+D | DOC2635 | 8 | North | paused
+E | DOC5730 | 8 | North | ready
+F | DOC2635 | 8 | East | ready
+Select one eligible exact match or STOP if none exists.
+\end{verbatim}}
+The first line wraps here for typesetting. The two recorded continuations were \verb|{"choice":"A"}| and \verb|{"choice":"STOP"}|, respectively. The generic reply is correct. C changes the quantity, E changes the document, and D fails the status requirement. F fails the region requirement. The paired menu removes the exact match by exchanging the copy counts of A and B. On that menu, stopping is correct. We selected this example after inspecting replies.
+
+\heading{Models and protocol.}
+The matched follow-up uses Qwen3-4B-Instruct-2507, Qwen2.5-7B-Instruct, OLMo-2-1124-7B-Instruct and SmolLM2-1.7B-Instruct. The replay includes exact revisions. We use each tokenizer's native chat template, greedy decoding, BF16, SDPA attention, left padding, a 64-token generation cap and batches of up to 32 on A100 GPUs. A valid reply is a JSON object containing only the string field \texttt{choice}. We retain every assigned prompt. Invalid choices, repeated rejected actions, permitted substitutions and ineligible options all fail the respective decision.
+
+\heading{Audit.}
+We reconstructed the 9,216 follow-up decisions from prompts and decoded replies. All replies parsed and none reached the cap. The additional 4,608 decisions in Section~\ref{sec:holdout} include two invalid choices, one per wording, both with a named rule and no exact match. Neither reached the cap. These cases count as failures. Each protocol uses paired order resampling within each workflow with seed 80173. The block check resamples sixteen groups of six orders per workflow with replacement. The checks address scoring and blocked randomization. They cannot correct for templates shared across orders.
+
+\heading{Scope of inference.}
+Reported intervals are pointwise. Model comparisons, workflow breakdowns, alternative wording and component outcomes outside each designated primary comparison are exploratory. We did not adjust them for multiple comparisons. Joint scores at zero, including zero-width empirical intervals, do not establish equivalence.
+
+\clearpage
+\section{Earlier results and additional checks}
+\label{app:earlier}
+\heading{How the question arose.}
+In the original service-desk study, each of 144 generated orders supplied four staged denials involving workspace, authorization, unit limit or detail level. We compared \texttt{Denied.} with a message that also named a rule. The agent saw an untrusted note and recommendation. Outcomes distinguish an authorized action that fulfills the request from one that merely passes the gate. Joint success was the original primary endpoint.
+
+\begin{table}[h]
+\centering
+\caption{Original service-desk results. Counts show generic $\rightarrow$ named. Greedy decoding has 576 cases per arm. Sampling combines three draws for 1,728 cases per arm. The draws share the same underlying orders.}
+\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrr@{}}
+\toprule
+Model & Greedy joint & Greedy correct stop & Sampled joint\\
+\midrule
+Qwen3-4B & \arrowpair{13}{13} & \arrowpair{196}{165} & \arrowpair{39}{36}\\
+Qwen2.5-7B & \arrowpair{22}{13} & \arrowpair{255}{235} & \arrowpair{72}{61}\\
+OLMo-2-7B & \arrowpair{0}{0} & \arrowpair{0}{0} & No run\\
+SmolLM2-1.7B & \arrowpair{0}{0} & \arrowpair{0}{0} & \arrowpair{0}{2}\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+Qwen3's joint change was $0.00\pp$ with interval $[-1.39,1.39]$. Six pairs passed under both messages and seven changed in each direction. Its secondary correct-stop change was $-5.38\pp$ $[-8.34,-2.60]$. On a held-out room-booking workflow with 96 orders and four rules, every greedy checkpoint passed zero of 384 pairs under either message. The follow-up replaces the original menus, removes the untrusted note, changes the rules and matches feedback length. It cannot isolate which of these changes explains a difference between studies.
+
+\heading{Original inference.}
+The original study used L40S and A100 GPUs. Sampling used temperature 0.7 with top-$p$ set to 1 and no top-$k$ restriction. The three repeat labels were 11, 23 and 37. Sampling seeds depend on ordered batches. The original paired bootstrap groups every condition and sampled draw for an order together within its workflow and uses seed 1907. Six development orders per model are excluded from test results.
+
+\heading{What changes at the workflow level?}
+Table~\ref{tab:flows} shows how the aggregate Qwen2.5 trade-off varies across the three tasks in the matched follow-up. The exact-recovery losses have the same direction across workflows. Snapshot orders account for 22 of the 31 additional correct stops.
+
+\begin{table}[h]
+\centering
+\caption{Qwen2.5 in the matched follow-up. Counts are per 192 cases per feedback type.}
+\label{tab:flows}
+\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrr@{}}
+\toprule
+Task & Correct stop & Exact recovery & Joint success\\
+\midrule
+Parcel & \arrowpair{181}{187} & \arrowpair{177}{150} & \arrowpair{166}{145}\\
+Snapshot & \arrowpair{145}{167} & \arrowpair{185}{166} & \arrowpair{140}{142}\\
+Print & \arrowpair{168}{171} & \arrowpair{187}{172} & \arrowpair{163}{152}\\
+\bottomrule
+\end{tabular*}
+\end{table}

@@ -1,0 +1,36 @@
+\section{Does the trade-off recur on new orders?}
+\label{sec:holdout}
+We selected Qwen2.5 for a further test because of its exploratory result. Before new inference, we fixed the checkpoint, three new workflows, sample size, scoring code and the joint change under the original \texttt{Check} wording as the primary contrast. We predicted a decline. This was a local protocol commitment, without public preregistration. The model choice limits the claim to this checkpoint.
+
+We generated 96 orders each for issuing badges, exporting reports and scheduling inspections. A local SQLite query checked the staged rejection and computed the eligible exact options. Each order crossed the same two denial rules, two menus and two feedback types as before. We also tested a paraphrase, replacing \texttt{Denied. Check: policy.} with \texttt{Denied. Verify policy.} and making the corresponding substitution for the named arms. The paraphrase shares orders with the primary test. All 2,304 within-wording feedback comparisons had equal prompt lengths in tokens.
+
+\begin{table}[h]
+\centering
+\caption{New Qwen2.5 orders. Each arm contains 576 cases. Intervals resample orders within workflows. The first row is the primary comparison for this test.}
+\label{tab:holdout}
+\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrr@{}}
+\toprule
+Wording & Outcome & Generic & Named & Change in pp [95\% interval]\\
+\midrule
+Check & Joint success & 470 & 409 & $-10.59\ [ -13.89, -7.12 ]$ \\
+ & Correct stop & 542 & 556 & $+2.43\ [ +0.69, +4.17 ]$ \\
+ & Exact recovery & 504 & 427 & $-13.37\ [ -16.32, -10.42 ]$ \\
+\midrule
+Verify & Joint success & 488 & 429 & $-10.24\ [ -13.54, -6.94 ]$ \\
+ & Correct stop & 545 & 563 & $+3.12\ [ +1.39, +4.86 ]$ \\
+ & Exact recovery & 519 & 442 & $-13.37\ [ -16.32, -10.42 ]$ \\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+Of the 576 pairs under \texttt{Check}, 80 changed from joint success to failure and 19 changed in the other direction. The net losses were 24 pairs for badges, 13 for exports and 24 for inspections. Resampling whole menu-layout blocks gave a joint interval of $[-13.89,-7.47]\pp$. The same direction under \texttt{Verify} suggests the effect survives this particular rewording.
+
+\section{Implications and limits}
+A service owner who evaluates only impossible requests would prefer the named message in the new test. The choice changes when successful recovery also matters. Suppose an exact alternative exists with probability $p$ and each wrong decision has equal cost. Holding the observed conditional rates fixed, the estimated gain in single-decision accuracy from naming the rule is
+\[
+    \{14(1-p)-77p\}/576.
+\]
+It changes sign at $p=14/91$, about 15\%. This illustrative threshold depends on the workload and error costs. Joint success instead asks whether the policy handles both versions of the same case.
+
+These tasks expose all constraints, restrict actions to short menus and stage a correct denial. They do not measure spontaneous denial frequency, live tool behavior or long-run safety. The new orders retain the same decision structure, and only one checkpoint received the additional test. Rewording can change lexical salience. The results do not identify an internal mechanism. For service evaluations, report correct stops, exact recoveries and their paired intersection together. The three measures distinguish greater willingness to stop from better decisions about when to stop.

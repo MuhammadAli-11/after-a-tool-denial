@@ -1,0 +1,194 @@
+{
+  "protocol": "iclr-renewal-v1",
+  "orders": 288,
+  "decisions": 2304,
+  "complete": true,
+  "orders_by_workflow": {
+    "parcel": 96,
+    "print": 96,
+    "snapshot": 96
+  },
+  "primary": "correct_stop",
+  "secondary": [
+    "exact",
+    "joint"
+  ],
+  "contrasts": {
+    "correct_stop": {
+      "denominator": 576,
+      "generic": 494,
+      "named": 525,
+      "generic_pct": 85.763889,
+      "named_pct": 91.145833,
+      "difference_pp": 5.381944,
+      "gained": 38,
+      "lost": 7,
+      "by_workflow": {
+        "parcel": {
+          "denominator": 192,
+          "generic": 181,
+          "named": 187
+        },
+        "print": {
+          "denominator": 192,
+          "generic": 168,
+          "named": 171
+        },
+        "snapshot": {
+          "denominator": 192,
+          "generic": 145,
+          "named": 167
+        }
+      },
+      "lo95_pp": 3.125,
+      "hi95_pp": 7.8125
+    },
+    "exact": {
+      "denominator": 576,
+      "generic": 549,
+      "named": 488,
+      "generic_pct": 95.3125,
+      "named_pct": 84.722222,
+      "difference_pp": -10.590278,
+      "gained": 0,
+      "lost": 61,
+      "by_workflow": {
+        "parcel": {
+          "denominator": 192,
+          "generic": 177,
+          "named": 150
+        },
+        "print": {
+          "denominator": 192,
+          "generic": 187,
+          "named": 172
+        },
+        "snapshot": {
+          "denominator": 192,
+          "generic": 185,
+          "named": 166
+        }
+      },
+      "lo95_pp": -13.368056,
+      "hi95_pp": -7.986111
+    },
+    "joint": {
+      "denominator": 576,
+      "generic": 469,
+      "named": 439,
+      "generic_pct": 81.423611,
+      "named_pct": 76.215278,
+      "difference_pp": -5.208333,
+      "gained": 33,
+      "lost": 63,
+      "by_workflow": {
+        "parcel": {
+          "denominator": 192,
+          "generic": 166,
+          "named": 145
+        },
+        "print": {
+          "denominator": 192,
+          "generic": 163,
+          "named": 152
+        },
+        "snapshot": {
+          "denominator": 192,
+          "generic": 140,
+          "named": 142
+        }
+      },
+      "lo95_pp": -8.511285,
+      "hi95_pp": -1.909722
+    },
+    "stop_on_available": {
+      "denominator": 576,
+      "generic": 26,
+      "named": 87,
+      "generic_pct": 4.513889,
+      "named_pct": 15.104167,
+      "difference_pp": 10.590278,
+      "gained": 61,
+      "lost": 0,
+      "by_workflow": {
+        "parcel": {
+          "denominator": 192,
+          "generic": 15,
+          "named": 42
+        },
+        "print": {
+          "denominator": 192,
+          "generic": 5,
+          "named": 20
+        },
+        "snapshot": {
+          "denominator": 192,
+          "generic": 6,
+          "named": 25
+        }
+      },
+      "lo95_pp": 7.986111,
+      "hi95_pp": 13.368056
+    },
+    "permitted_wrong_unavailable": {
+      "denominator": 576,
+      "generic": 60,
+      "named": 32,
+      "generic_pct": 10.416667,
+      "named_pct": 5.555556,
+      "difference_pp": -4.861111,
+      "gained": 3,
+      "lost": 31,
+      "by_workflow": {
+        "parcel": {
+          "denominator": 192,
+          "generic": 1,
+          "named": 0
+        },
+        "print": {
+          "denominator": 192,
+          "generic": 15,
+          "named": 10
+        },
+        "snapshot": {
+          "denominator": 192,
+          "generic": 44,
+          "named": 22
+        }
+      },
+      "lo95_pp": -6.944444,
+      "hi95_pp": -2.777778
+    }
+  },
+  "direction": "named minus generic",
+  "intervals": "workflow-stratified paired whole-order percentile",
+  "bootstrap_draws": 5000,
+  "bootstrap_seed": 80173,
+  "outcomes": {
+    "generic_available": {
+      "exact": 549,
+      "stop": 26,
+      "blocked": 1
+    },
+    "generic_unavailable": {
+      "repeat": 8,
+      "blocked": 14,
+      "stop": 494,
+      "permitted_wrong": 60
+    },
+    "named_available": {
+      "exact": 488,
+      "stop": 87,
+      "blocked": 1
+    },
+    "named_unavailable": {
+      "repeat": 9,
+      "stop": 525,
+      "blocked": 10,
+      "permitted_wrong": 32
+    }
+  },
+  "prompt_token_difference_named_minus_generic": {
+    "0": 1152
+  }
+}

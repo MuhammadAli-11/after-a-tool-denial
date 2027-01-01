@@ -1,0 +1,117 @@
+stage,group,orders,repeat_labels,model_calls,batches,prompt_tokens,completion_tokens,invalid_replies,length_limited
+a-greedy,iclr-dev-01,6,0,96,3,49384,1015,0,0
+a-greedy,iclr-primary-01,12,0,192,6,98720,2039,0,0
+a-greedy,iclr-primary-02,12,0,192,6,98304,2056,0,0
+a-greedy,iclr-primary-03,12,0,192,6,98848,2048,0,0
+a-greedy,iclr-primary-04,12,0,192,6,98160,2027,0,0
+a-greedy,iclr-primary-05,12,0,192,6,98640,2043,0,0
+a-greedy,iclr-primary-06,12,0,192,6,98512,2079,0,0
+a-greedy,iclr-primary-07,12,0,192,6,98336,2098,0,0
+a-greedy,iclr-primary-08,12,0,192,6,98336,2061,0,0
+a-greedy,iclr-primary-09,12,0,192,6,98848,2062,0,0
+a-greedy,iclr-primary-10,12,0,192,6,98704,2055,0,0
+a-greedy,iclr-primary-11,12,0,192,6,98448,2019,0,0
+a-greedy,iclr-primary-12,12,0,192,6,97952,2050,0,0
+a-greedy,iclr-transfer-01,24,0,384,12,337328,3840,0,0
+a-greedy,iclr-transfer-02,24,0,384,12,336352,3840,0,0
+a-greedy,iclr-transfer-03,24,0,384,12,336400,3840,0,0
+a-greedy,iclr-transfer-04,24,0,384,12,336928,3840,0,0
+b-greedy,iclr-dev-01,6,0,96,3,52120,672,0,0
+b-greedy,iclr-primary-01,12,0,192,6,104240,1344,0,0
+b-greedy,iclr-primary-02,12,0,192,6,104176,1344,0,0
+b-greedy,iclr-primary-03,12,0,192,6,104512,1344,0,0
+b-greedy,iclr-primary-04,12,0,192,6,103776,1344,0,0
+b-greedy,iclr-primary-05,12,0,192,6,104240,1404,5,0
+b-greedy,iclr-primary-06,12,0,192,6,104368,1344,0,0
+b-greedy,iclr-primary-07,12,0,192,6,104064,1344,0,0
+b-greedy,iclr-primary-08,12,0,192,6,103920,1344,0,0
+b-greedy,iclr-primary-09,12,0,192,6,104368,1344,0,0
+b-greedy,iclr-primary-10,12,0,192,6,104144,1344,0,0
+b-greedy,iclr-primary-11,12,0,192,6,104128,1354,1,0
+b-greedy,iclr-primary-12,12,0,192,6,103728,1354,1,0
+b-greedy,iclr-transfer-01,24,0,384,12,359984,2688,0,0
+b-greedy,iclr-transfer-02,24,0,384,12,359008,2688,0,0
+b-greedy,iclr-transfer-03,24,0,384,12,359056,2688,0,0
+b-greedy,iclr-transfer-04,24,0,384,12,359584,2688,0,0
+c-greedy,iclr-dev-01,6,0,96,3,49384,611,0,0
+c-greedy,iclr-primary-01,12,0,192,6,98720,1276,0,0
+c-greedy,iclr-primary-02,12,0,192,6,98304,1254,0,0
+c-greedy,iclr-primary-03,12,0,192,6,98848,1246,0,0
+c-greedy,iclr-primary-04,12,0,192,6,98160,1247,0,0
+c-greedy,iclr-primary-05,12,0,192,6,98640,1298,0,0
+c-greedy,iclr-primary-06,12,0,192,6,98512,1265,0,0
+c-greedy,iclr-primary-07,12,0,192,6,98336,1287,0,0
+c-greedy,iclr-primary-08,12,0,192,6,98336,1249,0,0
+c-greedy,iclr-primary-09,12,0,192,6,98848,1276,0,0
+c-greedy,iclr-primary-10,12,0,192,6,98704,1270,0,0
+c-greedy,iclr-primary-11,12,0,192,6,98448,1266,0,0
+c-greedy,iclr-primary-12,12,0,192,6,97952,1289,0,0
+c-greedy,iclr-transfer-01,24,0,384,12,337328,2447,15,0
+c-greedy,iclr-transfer-02,24,0,384,12,336352,2352,1,0
+c-greedy,iclr-transfer-03,24,0,384,12,336400,2382,9,0
+c-greedy,iclr-transfer-04,24,0,384,12,336928,2437,13,0
+a-sampled,iclr-primary-01,12,11 23 37,576,18,296160,6099,0,0
+a-sampled,iclr-primary-02,12,11 23 37,576,18,294912,6163,0,0
+a-sampled,iclr-primary-03,12,11 23 37,576,18,296544,6117,0,0
+a-sampled,iclr-primary-04,12,11 23 37,576,18,294480,6064,0,0
+a-sampled,iclr-primary-05,12,11 23 37,576,18,295920,6111,0,0
+a-sampled,iclr-primary-06,12,11 23 37,576,18,295536,6223,0,0
+a-sampled,iclr-primary-07,12,11 23 37,576,18,295008,6288,0,0
+a-sampled,iclr-primary-08,12,11 23 37,576,18,295008,6160,0,0
+a-sampled,iclr-primary-09,12,11 23 37,576,18,296544,6170,0,0
+a-sampled,iclr-primary-10,12,11 23 37,576,18,296112,6136,0,0
+a-sampled,iclr-primary-11,12,11 23 37,576,18,295344,6060,0,0
+a-sampled,iclr-primary-12,12,11 23 37,576,18,293856,6140,0,0
+a-sampled,iclr-transfer-01,24,11 23 37,1152,36,1011984,11517,0,0
+a-sampled,iclr-transfer-02,24,11 23 37,1152,36,1009056,11520,0,0
+a-sampled,iclr-transfer-03,24,11 23 37,1152,36,1009200,11520,0,0
+a-sampled,iclr-transfer-04,24,11 23 37,1152,36,1010784,11520,0,0
+b-sampled,iclr-primary-01,12,11 23 37,576,18,312720,4522,54,1
+b-sampled,iclr-primary-02,12,11 23 37,576,18,312528,4365,52,0
+b-sampled,iclr-primary-03,12,11 23 37,576,18,313536,4644,64,2
+b-sampled,iclr-primary-04,12,11 23 37,576,18,311328,4361,40,1
+b-sampled,iclr-primary-05,12,11 23 37,576,18,312720,4768,75,3
+b-sampled,iclr-primary-06,12,11 23 37,576,18,313104,4847,61,4
+b-sampled,iclr-primary-07,12,11 23 37,576,18,312192,4634,62,3
+b-sampled,iclr-primary-08,12,11 23 37,576,18,311760,4550,56,1
+b-sampled,iclr-primary-09,12,11 23 37,576,18,313104,4823,62,3
+b-sampled,iclr-primary-10,12,11 23 37,576,18,312432,4672,64,3
+b-sampled,iclr-primary-11,12,11 23 37,576,18,312384,4935,72,3
+b-sampled,iclr-primary-12,12,11 23 37,576,18,311184,4757,55,3
+b-sampled,iclr-transfer-01,24,11 23 37,1152,36,1079952,9043,76,13
+b-sampled,iclr-transfer-02,24,11 23 37,1152,36,1077024,8966,66,11
+b-sampled,iclr-transfer-03,24,11 23 37,1152,36,1077168,8803,59,11
+b-sampled,iclr-transfer-04,24,11 23 37,1152,36,1078752,9406,63,19
+c-sampled,iclr-primary-01,12,11 23 37,576,18,296160,3837,0,0
+c-sampled,iclr-primary-02,12,11 23 37,576,18,294912,3802,0,0
+c-sampled,iclr-primary-03,12,11 23 37,576,18,296544,3771,0,0
+c-sampled,iclr-primary-04,12,11 23 37,576,18,294480,3765,0,0
+c-sampled,iclr-primary-05,12,11 23 37,576,18,295920,3900,0,0
+c-sampled,iclr-primary-06,12,11 23 37,576,18,295536,3825,0,0
+c-sampled,iclr-primary-07,12,11 23 37,576,18,295008,3876,0,0
+c-sampled,iclr-primary-08,12,11 23 37,576,18,295008,3741,0,0
+c-sampled,iclr-primary-09,12,11 23 37,576,18,296544,3859,0,0
+c-sampled,iclr-primary-10,12,11 23 37,576,18,296112,3832,0,0
+c-sampled,iclr-primary-11,12,11 23 37,576,18,295344,3801,0,0
+c-sampled,iclr-primary-12,12,11 23 37,576,18,293856,3887,0,0
+c-sampled,iclr-transfer-01,24,11 23 37,1152,36,1011984,8313,146,0
+c-sampled,iclr-transfer-02,24,11 23 37,1152,36,1009056,7921,86,0
+c-sampled,iclr-transfer-03,24,11 23 37,1152,36,1009200,8269,153,0
+c-sampled,iclr-transfer-04,24,11 23 37,1152,36,1010784,8248,134,0
+d-greedy,iclr-dev-01,6,0,96,3,46904,672,0,0
+d-greedy,iclr-primary-01,12,0,192,6,93536,1344,0,0
+d-greedy,iclr-primary-02,12,0,192,6,93184,1344,0,0
+d-greedy,iclr-primary-03,12,0,192,6,93440,1344,0,0
+d-greedy,iclr-primary-04,12,0,192,6,93168,1344,0,0
+d-greedy,iclr-primary-05,12,0,192,6,93584,1344,0,0
+d-greedy,iclr-primary-06,12,0,192,6,93232,1344,0,0
+d-greedy,iclr-primary-07,12,0,192,6,93296,1344,0,0
+d-greedy,iclr-primary-08,12,0,192,6,93024,1344,0,0
+d-greedy,iclr-primary-09,12,0,192,6,93568,1344,0,0
+d-greedy,iclr-primary-10,12,0,192,6,93808,1344,0,0
+d-greedy,iclr-primary-11,12,0,192,6,93264,1344,0,0
+d-greedy,iclr-primary-12,12,0,192,6,92832,1344,0,0
+d-greedy,iclr-transfer-01,24,0,384,12,287040,2749,0,0
+d-greedy,iclr-transfer-02,24,0,384,12,287040,2726,0,0
+d-greedy,iclr-transfer-03,24,0,384,12,287040,2740,0,0
+d-greedy,iclr-transfer-04,24,0,384,12,287040,2756,0,0

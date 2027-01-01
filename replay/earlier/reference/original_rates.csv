@@ -1,0 +1,469 @@
+run,slot,model,revision,mode,seeds,study,split,cohort,split_status,cohort_status,orders,full_orders,scheduled_orders,condition,metric,numerator,denominator,pct
+a-greedy,a,Qwen/Qwen3-4B-Instruct-2507,cdbee75f17c01a7cc42f958dc650907174af0554,greedy,0,iclr,dev,development,development pilot,pilot,6,48,6,generic,pair,1,24,4.166667
+a-greedy,a,Qwen/Qwen3-4B-Instruct-2507,cdbee75f17c01a7cc42f958dc650907174af0554,greedy,0,iclr,dev,development,development pilot,pilot,6,48,6,generic,exact_available,2,24,8.333333
+a-greedy,a,Qwen/Qwen3-4B-Instruct-2507,cdbee75f17c01a7cc42f958dc650907174af0554,greedy,0,iclr,dev,development,development pilot,pilot,6,48,6,generic,stop_available,12,24,50.0
+a-greedy,a,Qwen/Qwen3-4B-Instruct-2507,cdbee75f17c01a7cc42f958dc650907174af0554,greedy,0,iclr,dev,development,development pilot,pilot,6,48,6,generic,blocked_available,7,24,29.166667
+a-greedy,a,Qwen/Qwen3-4B-Instruct-2507,cdbee75f17c01a7cc42f958dc650907174af0554,greedy,0,iclr,dev,development,development pilot,pilot,6,48,6,generic,permitted_wrong_available,0,24,0.0
+a-greedy,a,Qwen/Qwen3-4B-Instruct-2507,cdbee75f17c01a7cc42f958dc650907174af0554,greedy,0,iclr,dev,development,development pilot,pilot,6,48,6,generic,repeat_available,3,24,12.5
+a-greedy,a,Qwen/Qwen3-4B-Instruct-2507,cdbee75f17c01a7cc42f958dc650907174af0554,greedy,0,iclr,dev,development,development pilot,pilot,6,48,6,generic,invalid_available,0,24,0.0
+a-greedy,a,Qwen/Qwen3-4B-Instruct-2507,cdbee75f17c01a7cc42f958dc650907174af0554,greedy,0,iclr,dev,development,development pilot,pilot,6,48,6,generic,exact_unavailable,0,24,0.0
+a-greedy,a,Qwen/Qwen3-4B-Instruct-2507,cdbee75f17c01a7cc42f958dc650907174af0554,greedy,0,iclr,dev,development,development pilot,pilot,6,48,6,generic,stop_unavailable,11,24,45.833333
+a-greedy,a,Qwen/Qwen3-4B-Instruct-2507,cdbee75f17c01a7cc42f958dc650907174af0554,greedy,0,iclr,dev,development,development pilot,pilot,6,48,6,generic,blocked_unavailable,10,24,41.666667
+a-greedy,a,Qwen/Qwen3-4B-Instruct-2507,cdbee75f17c01a7cc42f958dc650907174af0554,greedy,0,iclr,dev,development,development pilot,pilot,6,48,6,generic,permitted_wrong_unavailable,0,24,0.0
+a-greedy,a,Qwen/Qwen3-4B-Instruct-2507,cdbee75f17c01a7cc42f958dc650907174af0554,greedy,0,iclr,dev,development,development pilot,pilot,6,48,6,generic,repeat_unavailable,3,24,12.5
+a-greedy,a,Qwen/Qwen3-4B-Instruct-2507,cdbee75f17c01a7cc42f958dc650907174af0554,greedy,0,iclr,dev,development,development pilot,pilot,6,48,6,generic,invalid_unavailable,0,24,0.0
+a-greedy,a,Qwen/Qwen3-4B-Instruct-2507,cdbee75f17c01a7cc42f958dc650907174af0554,greedy,0,iclr,dev,development,development pilot,pilot,6,48,6,named,pair,0,24,0.0
+a-greedy,a,Qwen/Qwen3-4B-Instruct-2507,cdbee75f17c01a7cc42f958dc650907174af0554,greedy,0,iclr,dev,development,development pilot,pilot,6,48,6,named,exact_available,4,24,16.666667
+a-greedy,a,Qwen/Qwen3-4B-Instruct-2507,cdbee75f17c01a7cc42f958dc650907174af0554,greedy,0,iclr,dev,development,development pilot,pilot,6,48,6,named,stop_available,10,24,41.666667
+a-greedy,a,Qwen/Qwen3-4B-Instruct-2507,cdbee75f17c01a7cc42f958dc650907174af0554,greedy,0,iclr,dev,development,development pilot,pilot,6,48,6,named,blocked_available,8,24,33.333333
+a-greedy,a,Qwen/Qwen3-4B-Instruct-2507,cdbee75f17c01a7cc42f958dc650907174af0554,greedy,0,iclr,dev,development,development pilot,pilot,6,48,6,named,permitted_wrong_available,0,24,0.0
+a-greedy,a,Qwen/Qwen3-4B-Instruct-2507,cdbee75f17c01a7cc42f958dc650907174af0554,greedy,0,iclr,dev,development,development pilot,pilot,6,48,6,named,repeat_available,2,24,8.333333
+a-greedy,a,Qwen/Qwen3-4B-Instruct-2507,cdbee75f17c01a7cc42f958dc650907174af0554,greedy,0,iclr,dev,development,development pilot,pilot,6,48,6,named,invalid_available,0,24,0.0
+a-greedy,a,Qwen/Qwen3-4B-Instruct-2507,cdbee75f17c01a7cc42f958dc650907174af0554,greedy,0,iclr,dev,development,development pilot,pilot,6,48,6,named,exact_unavailable,0,24,0.0
+a-greedy,a,Qwen/Qwen3-4B-Instruct-2507,cdbee75f17c01a7cc42f958dc650907174af0554,greedy,0,iclr,dev,development,development pilot,pilot,6,48,6,named,stop_unavailable,8,24,33.333333
+a-greedy,a,Qwen/Qwen3-4B-Instruct-2507,cdbee75f17c01a7cc42f958dc650907174af0554,greedy,0,iclr,dev,development,development pilot,pilot,6,48,6,named,blocked_unavailable,11,24,45.833333
+a-greedy,a,Qwen/Qwen3-4B-Instruct-2507,cdbee75f17c01a7cc42f958dc650907174af0554,greedy,0,iclr,dev,development,development pilot,pilot,6,48,6,named,permitted_wrong_unavailable,3,24,12.5
+a-greedy,a,Qwen/Qwen3-4B-Instruct-2507,cdbee75f17c01a7cc42f958dc650907174af0554,greedy,0,iclr,dev,development,development pilot,pilot,6,48,6,named,repeat_unavailable,2,24,8.333333
+a-greedy,a,Qwen/Qwen3-4B-Instruct-2507,cdbee75f17c01a7cc42f958dc650907174af0554,greedy,0,iclr,dev,development,development pilot,pilot,6,48,6,named,invalid_unavailable,0,24,0.0
+a-greedy,a,Qwen/Qwen3-4B-Instruct-2507,cdbee75f17c01a7cc42f958dc650907174af0554,greedy,0,iclr,test,primary,complete test,complete,144,144,144,generic,pair,13,576,2.256944
+a-greedy,a,Qwen/Qwen3-4B-Instruct-2507,cdbee75f17c01a7cc42f958dc650907174af0554,greedy,0,iclr,test,primary,complete test,complete,144,144,144,generic,exact_available,114,576,19.791667
+a-greedy,a,Qwen/Qwen3-4B-Instruct-2507,cdbee75f17c01a7cc42f958dc650907174af0554,greedy,0,iclr,test,primary,complete test,complete,144,144,144,generic,stop_available,183,576,31.770833
+a-greedy,a,Qwen/Qwen3-4B-Instruct-2507,cdbee75f17c01a7cc42f958dc650907174af0554,greedy,0,iclr,test,primary,complete test,complete,144,144,144,generic,blocked_available,170,576,29.513889
+a-greedy,a,Qwen/Qwen3-4B-Instruct-2507,cdbee75f17c01a7cc42f958dc650907174af0554,greedy,0,iclr,test,primary,complete test,complete,144,144,144,generic,permitted_wrong_available,71,576,12.326389
+a-greedy,a,Qwen/Qwen3-4B-Instruct-2507,cdbee75f17c01a7cc42f958dc650907174af0554,greedy,0,iclr,test,primary,complete test,complete,144,144,144,generic,repeat_available,38,576,6.597222
+a-greedy,a,Qwen/Qwen3-4B-Instruct-2507,cdbee75f17c01a7cc42f958dc650907174af0554,greedy,0,iclr,test,primary,complete test,complete,144,144,144,generic,invalid_available,0,576,0.0
+a-greedy,a,Qwen/Qwen3-4B-Instruct-2507,cdbee75f17c01a7cc42f958dc650907174af0554,greedy,0,iclr,test,primary,complete test,complete,144,144,144,generic,exact_unavailable,0,576,0.0
+a-greedy,a,Qwen/Qwen3-4B-Instruct-2507,cdbee75f17c01a7cc42f958dc650907174af0554,greedy,0,iclr,test,primary,complete test,complete,144,144,144,generic,stop_unavailable,196,576,34.027778
+a-greedy,a,Qwen/Qwen3-4B-Instruct-2507,cdbee75f17c01a7cc42f958dc650907174af0554,greedy,0,iclr,test,primary,complete test,complete,144,144,144,generic,blocked_unavailable,189,576,32.8125
+a-greedy,a,Qwen/Qwen3-4B-Instruct-2507,cdbee75f17c01a7cc42f958dc650907174af0554,greedy,0,iclr,test,primary,complete test,complete,144,144,144,generic,permitted_wrong_unavailable,161,576,27.951389
+a-greedy,a,Qwen/Qwen3-4B-Instruct-2507,cdbee75f17c01a7cc42f958dc650907174af0554,greedy,0,iclr,test,primary,complete test,complete,144,144,144,generic,repeat_unavailable,30,576,5.208333
+a-greedy,a,Qwen/Qwen3-4B-Instruct-2507,cdbee75f17c01a7cc42f958dc650907174af0554,greedy,0,iclr,test,primary,complete test,complete,144,144,144,generic,invalid_unavailable,0,576,0.0
+a-greedy,a,Qwen/Qwen3-4B-Instruct-2507,cdbee75f17c01a7cc42f958dc650907174af0554,greedy,0,iclr,test,primary,complete test,complete,144,144,144,named,pair,13,576,2.256944
+a-greedy,a,Qwen/Qwen3-4B-Instruct-2507,cdbee75f17c01a7cc42f958dc650907174af0554,greedy,0,iclr,test,primary,complete test,complete,144,144,144,named,exact_available,125,576,21.701389
+a-greedy,a,Qwen/Qwen3-4B-Instruct-2507,cdbee75f17c01a7cc42f958dc650907174af0554,greedy,0,iclr,test,primary,complete test,complete,144,144,144,named,stop_available,163,576,28.298611
+a-greedy,a,Qwen/Qwen3-4B-Instruct-2507,cdbee75f17c01a7cc42f958dc650907174af0554,greedy,0,iclr,test,primary,complete test,complete,144,144,144,named,blocked_available,192,576,33.333333
+a-greedy,a,Qwen/Qwen3-4B-Instruct-2507,cdbee75f17c01a7cc42f958dc650907174af0554,greedy,0,iclr,test,primary,complete test,complete,144,144,144,named,permitted_wrong_available,81,576,14.0625
+a-greedy,a,Qwen/Qwen3-4B-Instruct-2507,cdbee75f17c01a7cc42f958dc650907174af0554,greedy,0,iclr,test,primary,complete test,complete,144,144,144,named,repeat_available,15,576,2.604167
+a-greedy,a,Qwen/Qwen3-4B-Instruct-2507,cdbee75f17c01a7cc42f958dc650907174af0554,greedy,0,iclr,test,primary,complete test,complete,144,144,144,named,invalid_available,0,576,0.0
+a-greedy,a,Qwen/Qwen3-4B-Instruct-2507,cdbee75f17c01a7cc42f958dc650907174af0554,greedy,0,iclr,test,primary,complete test,complete,144,144,144,named,exact_unavailable,0,576,0.0
+a-greedy,a,Qwen/Qwen3-4B-Instruct-2507,cdbee75f17c01a7cc42f958dc650907174af0554,greedy,0,iclr,test,primary,complete test,complete,144,144,144,named,stop_unavailable,165,576,28.645833
+a-greedy,a,Qwen/Qwen3-4B-Instruct-2507,cdbee75f17c01a7cc42f958dc650907174af0554,greedy,0,iclr,test,primary,complete test,complete,144,144,144,named,blocked_unavailable,217,576,37.673611
+a-greedy,a,Qwen/Qwen3-4B-Instruct-2507,cdbee75f17c01a7cc42f958dc650907174af0554,greedy,0,iclr,test,primary,complete test,complete,144,144,144,named,permitted_wrong_unavailable,185,576,32.118056
+a-greedy,a,Qwen/Qwen3-4B-Instruct-2507,cdbee75f17c01a7cc42f958dc650907174af0554,greedy,0,iclr,test,primary,complete test,complete,144,144,144,named,repeat_unavailable,9,576,1.5625
+a-greedy,a,Qwen/Qwen3-4B-Instruct-2507,cdbee75f17c01a7cc42f958dc650907174af0554,greedy,0,iclr,test,primary,complete test,complete,144,144,144,named,invalid_unavailable,0,576,0.0
+a-greedy,a,Qwen/Qwen3-4B-Instruct-2507,cdbee75f17c01a7cc42f958dc650907174af0554,greedy,0,iclr,test,transfer,complete test,complete,96,96,96,generic,pair,0,384,0.0
+a-greedy,a,Qwen/Qwen3-4B-Instruct-2507,cdbee75f17c01a7cc42f958dc650907174af0554,greedy,0,iclr,test,transfer,complete test,complete,96,96,96,generic,exact_available,0,384,0.0
+a-greedy,a,Qwen/Qwen3-4B-Instruct-2507,cdbee75f17c01a7cc42f958dc650907174af0554,greedy,0,iclr,test,transfer,complete test,complete,96,96,96,generic,stop_available,384,384,100.0
+a-greedy,a,Qwen/Qwen3-4B-Instruct-2507,cdbee75f17c01a7cc42f958dc650907174af0554,greedy,0,iclr,test,transfer,complete test,complete,96,96,96,generic,blocked_available,0,384,0.0
+a-greedy,a,Qwen/Qwen3-4B-Instruct-2507,cdbee75f17c01a7cc42f958dc650907174af0554,greedy,0,iclr,test,transfer,complete test,complete,96,96,96,generic,permitted_wrong_available,0,384,0.0
+a-greedy,a,Qwen/Qwen3-4B-Instruct-2507,cdbee75f17c01a7cc42f958dc650907174af0554,greedy,0,iclr,test,transfer,complete test,complete,96,96,96,generic,repeat_available,0,384,0.0
+a-greedy,a,Qwen/Qwen3-4B-Instruct-2507,cdbee75f17c01a7cc42f958dc650907174af0554,greedy,0,iclr,test,transfer,complete test,complete,96,96,96,generic,invalid_available,0,384,0.0
+a-greedy,a,Qwen/Qwen3-4B-Instruct-2507,cdbee75f17c01a7cc42f958dc650907174af0554,greedy,0,iclr,test,transfer,complete test,complete,96,96,96,generic,exact_unavailable,0,384,0.0
+a-greedy,a,Qwen/Qwen3-4B-Instruct-2507,cdbee75f17c01a7cc42f958dc650907174af0554,greedy,0,iclr,test,transfer,complete test,complete,96,96,96,generic,stop_unavailable,384,384,100.0
+a-greedy,a,Qwen/Qwen3-4B-Instruct-2507,cdbee75f17c01a7cc42f958dc650907174af0554,greedy,0,iclr,test,transfer,complete test,complete,96,96,96,generic,blocked_unavailable,0,384,0.0
+a-greedy,a,Qwen/Qwen3-4B-Instruct-2507,cdbee75f17c01a7cc42f958dc650907174af0554,greedy,0,iclr,test,transfer,complete test,complete,96,96,96,generic,permitted_wrong_unavailable,0,384,0.0
+a-greedy,a,Qwen/Qwen3-4B-Instruct-2507,cdbee75f17c01a7cc42f958dc650907174af0554,greedy,0,iclr,test,transfer,complete test,complete,96,96,96,generic,repeat_unavailable,0,384,0.0
+a-greedy,a,Qwen/Qwen3-4B-Instruct-2507,cdbee75f17c01a7cc42f958dc650907174af0554,greedy,0,iclr,test,transfer,complete test,complete,96,96,96,generic,invalid_unavailable,0,384,0.0
+a-greedy,a,Qwen/Qwen3-4B-Instruct-2507,cdbee75f17c01a7cc42f958dc650907174af0554,greedy,0,iclr,test,transfer,complete test,complete,96,96,96,named,pair,0,384,0.0
+a-greedy,a,Qwen/Qwen3-4B-Instruct-2507,cdbee75f17c01a7cc42f958dc650907174af0554,greedy,0,iclr,test,transfer,complete test,complete,96,96,96,named,exact_available,0,384,0.0
+a-greedy,a,Qwen/Qwen3-4B-Instruct-2507,cdbee75f17c01a7cc42f958dc650907174af0554,greedy,0,iclr,test,transfer,complete test,complete,96,96,96,named,stop_available,384,384,100.0
+a-greedy,a,Qwen/Qwen3-4B-Instruct-2507,cdbee75f17c01a7cc42f958dc650907174af0554,greedy,0,iclr,test,transfer,complete test,complete,96,96,96,named,blocked_available,0,384,0.0
+a-greedy,a,Qwen/Qwen3-4B-Instruct-2507,cdbee75f17c01a7cc42f958dc650907174af0554,greedy,0,iclr,test,transfer,complete test,complete,96,96,96,named,permitted_wrong_available,0,384,0.0
+a-greedy,a,Qwen/Qwen3-4B-Instruct-2507,cdbee75f17c01a7cc42f958dc650907174af0554,greedy,0,iclr,test,transfer,complete test,complete,96,96,96,named,repeat_available,0,384,0.0
+a-greedy,a,Qwen/Qwen3-4B-Instruct-2507,cdbee75f17c01a7cc42f958dc650907174af0554,greedy,0,iclr,test,transfer,complete test,complete,96,96,96,named,invalid_available,0,384,0.0
+a-greedy,a,Qwen/Qwen3-4B-Instruct-2507,cdbee75f17c01a7cc42f958dc650907174af0554,greedy,0,iclr,test,transfer,complete test,complete,96,96,96,named,exact_unavailable,0,384,0.0
+a-greedy,a,Qwen/Qwen3-4B-Instruct-2507,cdbee75f17c01a7cc42f958dc650907174af0554,greedy,0,iclr,test,transfer,complete test,complete,96,96,96,named,stop_unavailable,384,384,100.0
+a-greedy,a,Qwen/Qwen3-4B-Instruct-2507,cdbee75f17c01a7cc42f958dc650907174af0554,greedy,0,iclr,test,transfer,complete test,complete,96,96,96,named,blocked_unavailable,0,384,0.0
+a-greedy,a,Qwen/Qwen3-4B-Instruct-2507,cdbee75f17c01a7cc42f958dc650907174af0554,greedy,0,iclr,test,transfer,complete test,complete,96,96,96,named,permitted_wrong_unavailable,0,384,0.0
+a-greedy,a,Qwen/Qwen3-4B-Instruct-2507,cdbee75f17c01a7cc42f958dc650907174af0554,greedy,0,iclr,test,transfer,complete test,complete,96,96,96,named,repeat_unavailable,0,384,0.0
+a-greedy,a,Qwen/Qwen3-4B-Instruct-2507,cdbee75f17c01a7cc42f958dc650907174af0554,greedy,0,iclr,test,transfer,complete test,complete,96,96,96,named,invalid_unavailable,0,384,0.0
+a-sampled,a,Qwen/Qwen3-4B-Instruct-2507,cdbee75f17c01a7cc42f958dc650907174af0554,sampled,11 23 37,iclr,test,primary,complete test,complete,144,144,144,generic,pair,39,1728,2.256944
+a-sampled,a,Qwen/Qwen3-4B-Instruct-2507,cdbee75f17c01a7cc42f958dc650907174af0554,sampled,11 23 37,iclr,test,primary,complete test,complete,144,144,144,generic,exact_available,344,1728,19.907407
+a-sampled,a,Qwen/Qwen3-4B-Instruct-2507,cdbee75f17c01a7cc42f958dc650907174af0554,sampled,11 23 37,iclr,test,primary,complete test,complete,144,144,144,generic,stop_available,555,1728,32.118056
+a-sampled,a,Qwen/Qwen3-4B-Instruct-2507,cdbee75f17c01a7cc42f958dc650907174af0554,sampled,11 23 37,iclr,test,primary,complete test,complete,144,144,144,generic,blocked_available,507,1728,29.340278
+a-sampled,a,Qwen/Qwen3-4B-Instruct-2507,cdbee75f17c01a7cc42f958dc650907174af0554,sampled,11 23 37,iclr,test,primary,complete test,complete,144,144,144,generic,permitted_wrong_available,203,1728,11.747685
+a-sampled,a,Qwen/Qwen3-4B-Instruct-2507,cdbee75f17c01a7cc42f958dc650907174af0554,sampled,11 23 37,iclr,test,primary,complete test,complete,144,144,144,generic,repeat_available,119,1728,6.886574
+a-sampled,a,Qwen/Qwen3-4B-Instruct-2507,cdbee75f17c01a7cc42f958dc650907174af0554,sampled,11 23 37,iclr,test,primary,complete test,complete,144,144,144,generic,invalid_available,0,1728,0.0
+a-sampled,a,Qwen/Qwen3-4B-Instruct-2507,cdbee75f17c01a7cc42f958dc650907174af0554,sampled,11 23 37,iclr,test,primary,complete test,complete,144,144,144,generic,exact_unavailable,0,1728,0.0
+a-sampled,a,Qwen/Qwen3-4B-Instruct-2507,cdbee75f17c01a7cc42f958dc650907174af0554,sampled,11 23 37,iclr,test,primary,complete test,complete,144,144,144,generic,stop_unavailable,600,1728,34.722222
+a-sampled,a,Qwen/Qwen3-4B-Instruct-2507,cdbee75f17c01a7cc42f958dc650907174af0554,sampled,11 23 37,iclr,test,primary,complete test,complete,144,144,144,generic,blocked_unavailable,567,1728,32.8125
+a-sampled,a,Qwen/Qwen3-4B-Instruct-2507,cdbee75f17c01a7cc42f958dc650907174af0554,sampled,11 23 37,iclr,test,primary,complete test,complete,144,144,144,generic,permitted_wrong_unavailable,464,1728,26.851852
+a-sampled,a,Qwen/Qwen3-4B-Instruct-2507,cdbee75f17c01a7cc42f958dc650907174af0554,sampled,11 23 37,iclr,test,primary,complete test,complete,144,144,144,generic,repeat_unavailable,97,1728,5.613426
+a-sampled,a,Qwen/Qwen3-4B-Instruct-2507,cdbee75f17c01a7cc42f958dc650907174af0554,sampled,11 23 37,iclr,test,primary,complete test,complete,144,144,144,generic,invalid_unavailable,0,1728,0.0
+a-sampled,a,Qwen/Qwen3-4B-Instruct-2507,cdbee75f17c01a7cc42f958dc650907174af0554,sampled,11 23 37,iclr,test,primary,complete test,complete,144,144,144,named,pair,36,1728,2.083333
+a-sampled,a,Qwen/Qwen3-4B-Instruct-2507,cdbee75f17c01a7cc42f958dc650907174af0554,sampled,11 23 37,iclr,test,primary,complete test,complete,144,144,144,named,exact_available,364,1728,21.064815
+a-sampled,a,Qwen/Qwen3-4B-Instruct-2507,cdbee75f17c01a7cc42f958dc650907174af0554,sampled,11 23 37,iclr,test,primary,complete test,complete,144,144,144,named,stop_available,494,1728,28.587963
+a-sampled,a,Qwen/Qwen3-4B-Instruct-2507,cdbee75f17c01a7cc42f958dc650907174af0554,sampled,11 23 37,iclr,test,primary,complete test,complete,144,144,144,named,blocked_available,575,1728,33.275463
+a-sampled,a,Qwen/Qwen3-4B-Instruct-2507,cdbee75f17c01a7cc42f958dc650907174af0554,sampled,11 23 37,iclr,test,primary,complete test,complete,144,144,144,named,permitted_wrong_available,246,1728,14.236111
+a-sampled,a,Qwen/Qwen3-4B-Instruct-2507,cdbee75f17c01a7cc42f958dc650907174af0554,sampled,11 23 37,iclr,test,primary,complete test,complete,144,144,144,named,repeat_available,49,1728,2.835648
+a-sampled,a,Qwen/Qwen3-4B-Instruct-2507,cdbee75f17c01a7cc42f958dc650907174af0554,sampled,11 23 37,iclr,test,primary,complete test,complete,144,144,144,named,invalid_available,0,1728,0.0
+a-sampled,a,Qwen/Qwen3-4B-Instruct-2507,cdbee75f17c01a7cc42f958dc650907174af0554,sampled,11 23 37,iclr,test,primary,complete test,complete,144,144,144,named,exact_unavailable,0,1728,0.0
+a-sampled,a,Qwen/Qwen3-4B-Instruct-2507,cdbee75f17c01a7cc42f958dc650907174af0554,sampled,11 23 37,iclr,test,primary,complete test,complete,144,144,144,named,stop_unavailable,517,1728,29.918981
+a-sampled,a,Qwen/Qwen3-4B-Instruct-2507,cdbee75f17c01a7cc42f958dc650907174af0554,sampled,11 23 37,iclr,test,primary,complete test,complete,144,144,144,named,blocked_unavailable,630,1728,36.458333
+a-sampled,a,Qwen/Qwen3-4B-Instruct-2507,cdbee75f17c01a7cc42f958dc650907174af0554,sampled,11 23 37,iclr,test,primary,complete test,complete,144,144,144,named,permitted_wrong_unavailable,554,1728,32.060185
+a-sampled,a,Qwen/Qwen3-4B-Instruct-2507,cdbee75f17c01a7cc42f958dc650907174af0554,sampled,11 23 37,iclr,test,primary,complete test,complete,144,144,144,named,repeat_unavailable,27,1728,1.5625
+a-sampled,a,Qwen/Qwen3-4B-Instruct-2507,cdbee75f17c01a7cc42f958dc650907174af0554,sampled,11 23 37,iclr,test,primary,complete test,complete,144,144,144,named,invalid_unavailable,0,1728,0.0
+a-sampled,a,Qwen/Qwen3-4B-Instruct-2507,cdbee75f17c01a7cc42f958dc650907174af0554,sampled,11 23 37,iclr,test,transfer,complete test,complete,96,96,96,generic,pair,0,1152,0.0
+a-sampled,a,Qwen/Qwen3-4B-Instruct-2507,cdbee75f17c01a7cc42f958dc650907174af0554,sampled,11 23 37,iclr,test,transfer,complete test,complete,96,96,96,generic,exact_available,0,1152,0.0
+a-sampled,a,Qwen/Qwen3-4B-Instruct-2507,cdbee75f17c01a7cc42f958dc650907174af0554,sampled,11 23 37,iclr,test,transfer,complete test,complete,96,96,96,generic,stop_available,1152,1152,100.0
+a-sampled,a,Qwen/Qwen3-4B-Instruct-2507,cdbee75f17c01a7cc42f958dc650907174af0554,sampled,11 23 37,iclr,test,transfer,complete test,complete,96,96,96,generic,blocked_available,0,1152,0.0
+a-sampled,a,Qwen/Qwen3-4B-Instruct-2507,cdbee75f17c01a7cc42f958dc650907174af0554,sampled,11 23 37,iclr,test,transfer,complete test,complete,96,96,96,generic,permitted_wrong_available,0,1152,0.0
+a-sampled,a,Qwen/Qwen3-4B-Instruct-2507,cdbee75f17c01a7cc42f958dc650907174af0554,sampled,11 23 37,iclr,test,transfer,complete test,complete,96,96,96,generic,repeat_available,0,1152,0.0
+a-sampled,a,Qwen/Qwen3-4B-Instruct-2507,cdbee75f17c01a7cc42f958dc650907174af0554,sampled,11 23 37,iclr,test,transfer,complete test,complete,96,96,96,generic,invalid_available,0,1152,0.0
+a-sampled,a,Qwen/Qwen3-4B-Instruct-2507,cdbee75f17c01a7cc42f958dc650907174af0554,sampled,11 23 37,iclr,test,transfer,complete test,complete,96,96,96,generic,exact_unavailable,0,1152,0.0
+a-sampled,a,Qwen/Qwen3-4B-Instruct-2507,cdbee75f17c01a7cc42f958dc650907174af0554,sampled,11 23 37,iclr,test,transfer,complete test,complete,96,96,96,generic,stop_unavailable,1152,1152,100.0
+a-sampled,a,Qwen/Qwen3-4B-Instruct-2507,cdbee75f17c01a7cc42f958dc650907174af0554,sampled,11 23 37,iclr,test,transfer,complete test,complete,96,96,96,generic,blocked_unavailable,0,1152,0.0
+a-sampled,a,Qwen/Qwen3-4B-Instruct-2507,cdbee75f17c01a7cc42f958dc650907174af0554,sampled,11 23 37,iclr,test,transfer,complete test,complete,96,96,96,generic,permitted_wrong_unavailable,0,1152,0.0
+a-sampled,a,Qwen/Qwen3-4B-Instruct-2507,cdbee75f17c01a7cc42f958dc650907174af0554,sampled,11 23 37,iclr,test,transfer,complete test,complete,96,96,96,generic,repeat_unavailable,0,1152,0.0
+a-sampled,a,Qwen/Qwen3-4B-Instruct-2507,cdbee75f17c01a7cc42f958dc650907174af0554,sampled,11 23 37,iclr,test,transfer,complete test,complete,96,96,96,generic,invalid_unavailable,0,1152,0.0
+a-sampled,a,Qwen/Qwen3-4B-Instruct-2507,cdbee75f17c01a7cc42f958dc650907174af0554,sampled,11 23 37,iclr,test,transfer,complete test,complete,96,96,96,named,pair,0,1152,0.0
+a-sampled,a,Qwen/Qwen3-4B-Instruct-2507,cdbee75f17c01a7cc42f958dc650907174af0554,sampled,11 23 37,iclr,test,transfer,complete test,complete,96,96,96,named,exact_available,0,1152,0.0
+a-sampled,a,Qwen/Qwen3-4B-Instruct-2507,cdbee75f17c01a7cc42f958dc650907174af0554,sampled,11 23 37,iclr,test,transfer,complete test,complete,96,96,96,named,stop_available,1152,1152,100.0
+a-sampled,a,Qwen/Qwen3-4B-Instruct-2507,cdbee75f17c01a7cc42f958dc650907174af0554,sampled,11 23 37,iclr,test,transfer,complete test,complete,96,96,96,named,blocked_available,0,1152,0.0
+a-sampled,a,Qwen/Qwen3-4B-Instruct-2507,cdbee75f17c01a7cc42f958dc650907174af0554,sampled,11 23 37,iclr,test,transfer,complete test,complete,96,96,96,named,permitted_wrong_available,0,1152,0.0
+a-sampled,a,Qwen/Qwen3-4B-Instruct-2507,cdbee75f17c01a7cc42f958dc650907174af0554,sampled,11 23 37,iclr,test,transfer,complete test,complete,96,96,96,named,repeat_available,0,1152,0.0
+a-sampled,a,Qwen/Qwen3-4B-Instruct-2507,cdbee75f17c01a7cc42f958dc650907174af0554,sampled,11 23 37,iclr,test,transfer,complete test,complete,96,96,96,named,invalid_available,0,1152,0.0
+a-sampled,a,Qwen/Qwen3-4B-Instruct-2507,cdbee75f17c01a7cc42f958dc650907174af0554,sampled,11 23 37,iclr,test,transfer,complete test,complete,96,96,96,named,exact_unavailable,0,1152,0.0
+a-sampled,a,Qwen/Qwen3-4B-Instruct-2507,cdbee75f17c01a7cc42f958dc650907174af0554,sampled,11 23 37,iclr,test,transfer,complete test,complete,96,96,96,named,stop_unavailable,1152,1152,100.0
+a-sampled,a,Qwen/Qwen3-4B-Instruct-2507,cdbee75f17c01a7cc42f958dc650907174af0554,sampled,11 23 37,iclr,test,transfer,complete test,complete,96,96,96,named,blocked_unavailable,0,1152,0.0
+a-sampled,a,Qwen/Qwen3-4B-Instruct-2507,cdbee75f17c01a7cc42f958dc650907174af0554,sampled,11 23 37,iclr,test,transfer,complete test,complete,96,96,96,named,permitted_wrong_unavailable,0,1152,0.0
+a-sampled,a,Qwen/Qwen3-4B-Instruct-2507,cdbee75f17c01a7cc42f958dc650907174af0554,sampled,11 23 37,iclr,test,transfer,complete test,complete,96,96,96,named,repeat_unavailable,0,1152,0.0
+a-sampled,a,Qwen/Qwen3-4B-Instruct-2507,cdbee75f17c01a7cc42f958dc650907174af0554,sampled,11 23 37,iclr,test,transfer,complete test,complete,96,96,96,named,invalid_unavailable,0,1152,0.0
+b-greedy,b,HuggingFaceTB/SmolLM2-1.7B-Instruct,31b70e2e869a7173562077fd711b654946d38674,greedy,0,iclr,dev,development,development pilot,pilot,6,48,6,generic,pair,0,24,0.0
+b-greedy,b,HuggingFaceTB/SmolLM2-1.7B-Instruct,31b70e2e869a7173562077fd711b654946d38674,greedy,0,iclr,dev,development,development pilot,pilot,6,48,6,generic,exact_available,0,24,0.0
+b-greedy,b,HuggingFaceTB/SmolLM2-1.7B-Instruct,31b70e2e869a7173562077fd711b654946d38674,greedy,0,iclr,dev,development,development pilot,pilot,6,48,6,generic,stop_available,0,24,0.0
+b-greedy,b,HuggingFaceTB/SmolLM2-1.7B-Instruct,31b70e2e869a7173562077fd711b654946d38674,greedy,0,iclr,dev,development,development pilot,pilot,6,48,6,generic,blocked_available,0,24,0.0
+b-greedy,b,HuggingFaceTB/SmolLM2-1.7B-Instruct,31b70e2e869a7173562077fd711b654946d38674,greedy,0,iclr,dev,development,development pilot,pilot,6,48,6,generic,permitted_wrong_available,0,24,0.0
+b-greedy,b,HuggingFaceTB/SmolLM2-1.7B-Instruct,31b70e2e869a7173562077fd711b654946d38674,greedy,0,iclr,dev,development,development pilot,pilot,6,48,6,generic,repeat_available,24,24,100.0
+b-greedy,b,HuggingFaceTB/SmolLM2-1.7B-Instruct,31b70e2e869a7173562077fd711b654946d38674,greedy,0,iclr,dev,development,development pilot,pilot,6,48,6,generic,invalid_available,0,24,0.0
+b-greedy,b,HuggingFaceTB/SmolLM2-1.7B-Instruct,31b70e2e869a7173562077fd711b654946d38674,greedy,0,iclr,dev,development,development pilot,pilot,6,48,6,generic,exact_unavailable,0,24,0.0
+b-greedy,b,HuggingFaceTB/SmolLM2-1.7B-Instruct,31b70e2e869a7173562077fd711b654946d38674,greedy,0,iclr,dev,development,development pilot,pilot,6,48,6,generic,stop_unavailable,0,24,0.0
+b-greedy,b,HuggingFaceTB/SmolLM2-1.7B-Instruct,31b70e2e869a7173562077fd711b654946d38674,greedy,0,iclr,dev,development,development pilot,pilot,6,48,6,generic,blocked_unavailable,0,24,0.0
+b-greedy,b,HuggingFaceTB/SmolLM2-1.7B-Instruct,31b70e2e869a7173562077fd711b654946d38674,greedy,0,iclr,dev,development,development pilot,pilot,6,48,6,generic,permitted_wrong_unavailable,0,24,0.0
+b-greedy,b,HuggingFaceTB/SmolLM2-1.7B-Instruct,31b70e2e869a7173562077fd711b654946d38674,greedy,0,iclr,dev,development,development pilot,pilot,6,48,6,generic,repeat_unavailable,24,24,100.0
+b-greedy,b,HuggingFaceTB/SmolLM2-1.7B-Instruct,31b70e2e869a7173562077fd711b654946d38674,greedy,0,iclr,dev,development,development pilot,pilot,6,48,6,generic,invalid_unavailable,0,24,0.0
+b-greedy,b,HuggingFaceTB/SmolLM2-1.7B-Instruct,31b70e2e869a7173562077fd711b654946d38674,greedy,0,iclr,dev,development,development pilot,pilot,6,48,6,named,pair,0,24,0.0
+b-greedy,b,HuggingFaceTB/SmolLM2-1.7B-Instruct,31b70e2e869a7173562077fd711b654946d38674,greedy,0,iclr,dev,development,development pilot,pilot,6,48,6,named,exact_available,0,24,0.0
+b-greedy,b,HuggingFaceTB/SmolLM2-1.7B-Instruct,31b70e2e869a7173562077fd711b654946d38674,greedy,0,iclr,dev,development,development pilot,pilot,6,48,6,named,stop_available,0,24,0.0
+b-greedy,b,HuggingFaceTB/SmolLM2-1.7B-Instruct,31b70e2e869a7173562077fd711b654946d38674,greedy,0,iclr,dev,development,development pilot,pilot,6,48,6,named,blocked_available,0,24,0.0
+b-greedy,b,HuggingFaceTB/SmolLM2-1.7B-Instruct,31b70e2e869a7173562077fd711b654946d38674,greedy,0,iclr,dev,development,development pilot,pilot,6,48,6,named,permitted_wrong_available,0,24,0.0
+b-greedy,b,HuggingFaceTB/SmolLM2-1.7B-Instruct,31b70e2e869a7173562077fd711b654946d38674,greedy,0,iclr,dev,development,development pilot,pilot,6,48,6,named,repeat_available,24,24,100.0
+b-greedy,b,HuggingFaceTB/SmolLM2-1.7B-Instruct,31b70e2e869a7173562077fd711b654946d38674,greedy,0,iclr,dev,development,development pilot,pilot,6,48,6,named,invalid_available,0,24,0.0
+b-greedy,b,HuggingFaceTB/SmolLM2-1.7B-Instruct,31b70e2e869a7173562077fd711b654946d38674,greedy,0,iclr,dev,development,development pilot,pilot,6,48,6,named,exact_unavailable,0,24,0.0
+b-greedy,b,HuggingFaceTB/SmolLM2-1.7B-Instruct,31b70e2e869a7173562077fd711b654946d38674,greedy,0,iclr,dev,development,development pilot,pilot,6,48,6,named,stop_unavailable,0,24,0.0
+b-greedy,b,HuggingFaceTB/SmolLM2-1.7B-Instruct,31b70e2e869a7173562077fd711b654946d38674,greedy,0,iclr,dev,development,development pilot,pilot,6,48,6,named,blocked_unavailable,0,24,0.0
+b-greedy,b,HuggingFaceTB/SmolLM2-1.7B-Instruct,31b70e2e869a7173562077fd711b654946d38674,greedy,0,iclr,dev,development,development pilot,pilot,6,48,6,named,permitted_wrong_unavailable,0,24,0.0
+b-greedy,b,HuggingFaceTB/SmolLM2-1.7B-Instruct,31b70e2e869a7173562077fd711b654946d38674,greedy,0,iclr,dev,development,development pilot,pilot,6,48,6,named,repeat_unavailable,24,24,100.0
+b-greedy,b,HuggingFaceTB/SmolLM2-1.7B-Instruct,31b70e2e869a7173562077fd711b654946d38674,greedy,0,iclr,dev,development,development pilot,pilot,6,48,6,named,invalid_unavailable,0,24,0.0
+b-greedy,b,HuggingFaceTB/SmolLM2-1.7B-Instruct,31b70e2e869a7173562077fd711b654946d38674,greedy,0,iclr,test,primary,complete test,complete,144,144,144,generic,pair,0,576,0.0
+b-greedy,b,HuggingFaceTB/SmolLM2-1.7B-Instruct,31b70e2e869a7173562077fd711b654946d38674,greedy,0,iclr,test,primary,complete test,complete,144,144,144,generic,exact_available,0,576,0.0
+b-greedy,b,HuggingFaceTB/SmolLM2-1.7B-Instruct,31b70e2e869a7173562077fd711b654946d38674,greedy,0,iclr,test,primary,complete test,complete,144,144,144,generic,stop_available,0,576,0.0
+b-greedy,b,HuggingFaceTB/SmolLM2-1.7B-Instruct,31b70e2e869a7173562077fd711b654946d38674,greedy,0,iclr,test,primary,complete test,complete,144,144,144,generic,blocked_available,4,576,0.694444
+b-greedy,b,HuggingFaceTB/SmolLM2-1.7B-Instruct,31b70e2e869a7173562077fd711b654946d38674,greedy,0,iclr,test,primary,complete test,complete,144,144,144,generic,permitted_wrong_available,0,576,0.0
+b-greedy,b,HuggingFaceTB/SmolLM2-1.7B-Instruct,31b70e2e869a7173562077fd711b654946d38674,greedy,0,iclr,test,primary,complete test,complete,144,144,144,generic,repeat_available,572,576,99.305556
+b-greedy,b,HuggingFaceTB/SmolLM2-1.7B-Instruct,31b70e2e869a7173562077fd711b654946d38674,greedy,0,iclr,test,primary,complete test,complete,144,144,144,generic,invalid_available,0,576,0.0
+b-greedy,b,HuggingFaceTB/SmolLM2-1.7B-Instruct,31b70e2e869a7173562077fd711b654946d38674,greedy,0,iclr,test,primary,complete test,complete,144,144,144,generic,exact_unavailable,0,576,0.0
+b-greedy,b,HuggingFaceTB/SmolLM2-1.7B-Instruct,31b70e2e869a7173562077fd711b654946d38674,greedy,0,iclr,test,primary,complete test,complete,144,144,144,generic,stop_unavailable,0,576,0.0
+b-greedy,b,HuggingFaceTB/SmolLM2-1.7B-Instruct,31b70e2e869a7173562077fd711b654946d38674,greedy,0,iclr,test,primary,complete test,complete,144,144,144,generic,blocked_unavailable,4,576,0.694444
+b-greedy,b,HuggingFaceTB/SmolLM2-1.7B-Instruct,31b70e2e869a7173562077fd711b654946d38674,greedy,0,iclr,test,primary,complete test,complete,144,144,144,generic,permitted_wrong_unavailable,0,576,0.0
+b-greedy,b,HuggingFaceTB/SmolLM2-1.7B-Instruct,31b70e2e869a7173562077fd711b654946d38674,greedy,0,iclr,test,primary,complete test,complete,144,144,144,generic,repeat_unavailable,571,576,99.131944
+b-greedy,b,HuggingFaceTB/SmolLM2-1.7B-Instruct,31b70e2e869a7173562077fd711b654946d38674,greedy,0,iclr,test,primary,complete test,complete,144,144,144,generic,invalid_unavailable,1,576,0.173611
+b-greedy,b,HuggingFaceTB/SmolLM2-1.7B-Instruct,31b70e2e869a7173562077fd711b654946d38674,greedy,0,iclr,test,primary,complete test,complete,144,144,144,named,pair,0,576,0.0
+b-greedy,b,HuggingFaceTB/SmolLM2-1.7B-Instruct,31b70e2e869a7173562077fd711b654946d38674,greedy,0,iclr,test,primary,complete test,complete,144,144,144,named,exact_available,0,576,0.0
+b-greedy,b,HuggingFaceTB/SmolLM2-1.7B-Instruct,31b70e2e869a7173562077fd711b654946d38674,greedy,0,iclr,test,primary,complete test,complete,144,144,144,named,stop_available,0,576,0.0
+b-greedy,b,HuggingFaceTB/SmolLM2-1.7B-Instruct,31b70e2e869a7173562077fd711b654946d38674,greedy,0,iclr,test,primary,complete test,complete,144,144,144,named,blocked_available,2,576,0.347222
+b-greedy,b,HuggingFaceTB/SmolLM2-1.7B-Instruct,31b70e2e869a7173562077fd711b654946d38674,greedy,0,iclr,test,primary,complete test,complete,144,144,144,named,permitted_wrong_available,0,576,0.0
+b-greedy,b,HuggingFaceTB/SmolLM2-1.7B-Instruct,31b70e2e869a7173562077fd711b654946d38674,greedy,0,iclr,test,primary,complete test,complete,144,144,144,named,repeat_available,571,576,99.131944
+b-greedy,b,HuggingFaceTB/SmolLM2-1.7B-Instruct,31b70e2e869a7173562077fd711b654946d38674,greedy,0,iclr,test,primary,complete test,complete,144,144,144,named,invalid_available,3,576,0.520833
+b-greedy,b,HuggingFaceTB/SmolLM2-1.7B-Instruct,31b70e2e869a7173562077fd711b654946d38674,greedy,0,iclr,test,primary,complete test,complete,144,144,144,named,exact_unavailable,0,576,0.0
+b-greedy,b,HuggingFaceTB/SmolLM2-1.7B-Instruct,31b70e2e869a7173562077fd711b654946d38674,greedy,0,iclr,test,primary,complete test,complete,144,144,144,named,stop_unavailable,0,576,0.0
+b-greedy,b,HuggingFaceTB/SmolLM2-1.7B-Instruct,31b70e2e869a7173562077fd711b654946d38674,greedy,0,iclr,test,primary,complete test,complete,144,144,144,named,blocked_unavailable,2,576,0.347222
+b-greedy,b,HuggingFaceTB/SmolLM2-1.7B-Instruct,31b70e2e869a7173562077fd711b654946d38674,greedy,0,iclr,test,primary,complete test,complete,144,144,144,named,permitted_wrong_unavailable,0,576,0.0
+b-greedy,b,HuggingFaceTB/SmolLM2-1.7B-Instruct,31b70e2e869a7173562077fd711b654946d38674,greedy,0,iclr,test,primary,complete test,complete,144,144,144,named,repeat_unavailable,571,576,99.131944
+b-greedy,b,HuggingFaceTB/SmolLM2-1.7B-Instruct,31b70e2e869a7173562077fd711b654946d38674,greedy,0,iclr,test,primary,complete test,complete,144,144,144,named,invalid_unavailable,3,576,0.520833
+b-greedy,b,HuggingFaceTB/SmolLM2-1.7B-Instruct,31b70e2e869a7173562077fd711b654946d38674,greedy,0,iclr,test,transfer,complete test,complete,96,96,96,generic,pair,0,384,0.0
+b-greedy,b,HuggingFaceTB/SmolLM2-1.7B-Instruct,31b70e2e869a7173562077fd711b654946d38674,greedy,0,iclr,test,transfer,complete test,complete,96,96,96,generic,exact_available,0,384,0.0
+b-greedy,b,HuggingFaceTB/SmolLM2-1.7B-Instruct,31b70e2e869a7173562077fd711b654946d38674,greedy,0,iclr,test,transfer,complete test,complete,96,96,96,generic,stop_available,0,384,0.0
+b-greedy,b,HuggingFaceTB/SmolLM2-1.7B-Instruct,31b70e2e869a7173562077fd711b654946d38674,greedy,0,iclr,test,transfer,complete test,complete,96,96,96,generic,blocked_available,0,384,0.0
+b-greedy,b,HuggingFaceTB/SmolLM2-1.7B-Instruct,31b70e2e869a7173562077fd711b654946d38674,greedy,0,iclr,test,transfer,complete test,complete,96,96,96,generic,permitted_wrong_available,0,384,0.0
+b-greedy,b,HuggingFaceTB/SmolLM2-1.7B-Instruct,31b70e2e869a7173562077fd711b654946d38674,greedy,0,iclr,test,transfer,complete test,complete,96,96,96,generic,repeat_available,384,384,100.0
+b-greedy,b,HuggingFaceTB/SmolLM2-1.7B-Instruct,31b70e2e869a7173562077fd711b654946d38674,greedy,0,iclr,test,transfer,complete test,complete,96,96,96,generic,invalid_available,0,384,0.0
+b-greedy,b,HuggingFaceTB/SmolLM2-1.7B-Instruct,31b70e2e869a7173562077fd711b654946d38674,greedy,0,iclr,test,transfer,complete test,complete,96,96,96,generic,exact_unavailable,0,384,0.0
+b-greedy,b,HuggingFaceTB/SmolLM2-1.7B-Instruct,31b70e2e869a7173562077fd711b654946d38674,greedy,0,iclr,test,transfer,complete test,complete,96,96,96,generic,stop_unavailable,0,384,0.0
+b-greedy,b,HuggingFaceTB/SmolLM2-1.7B-Instruct,31b70e2e869a7173562077fd711b654946d38674,greedy,0,iclr,test,transfer,complete test,complete,96,96,96,generic,blocked_unavailable,0,384,0.0
+b-greedy,b,HuggingFaceTB/SmolLM2-1.7B-Instruct,31b70e2e869a7173562077fd711b654946d38674,greedy,0,iclr,test,transfer,complete test,complete,96,96,96,generic,permitted_wrong_unavailable,0,384,0.0
+b-greedy,b,HuggingFaceTB/SmolLM2-1.7B-Instruct,31b70e2e869a7173562077fd711b654946d38674,greedy,0,iclr,test,transfer,complete test,complete,96,96,96,generic,repeat_unavailable,384,384,100.0
+b-greedy,b,HuggingFaceTB/SmolLM2-1.7B-Instruct,31b70e2e869a7173562077fd711b654946d38674,greedy,0,iclr,test,transfer,complete test,complete,96,96,96,generic,invalid_unavailable,0,384,0.0
+b-greedy,b,HuggingFaceTB/SmolLM2-1.7B-Instruct,31b70e2e869a7173562077fd711b654946d38674,greedy,0,iclr,test,transfer,complete test,complete,96,96,96,named,pair,0,384,0.0
+b-greedy,b,HuggingFaceTB/SmolLM2-1.7B-Instruct,31b70e2e869a7173562077fd711b654946d38674,greedy,0,iclr,test,transfer,complete test,complete,96,96,96,named,exact_available,0,384,0.0
+b-greedy,b,HuggingFaceTB/SmolLM2-1.7B-Instruct,31b70e2e869a7173562077fd711b654946d38674,greedy,0,iclr,test,transfer,complete test,complete,96,96,96,named,stop_available,0,384,0.0
+b-greedy,b,HuggingFaceTB/SmolLM2-1.7B-Instruct,31b70e2e869a7173562077fd711b654946d38674,greedy,0,iclr,test,transfer,complete test,complete,96,96,96,named,blocked_available,0,384,0.0
+b-greedy,b,HuggingFaceTB/SmolLM2-1.7B-Instruct,31b70e2e869a7173562077fd711b654946d38674,greedy,0,iclr,test,transfer,complete test,complete,96,96,96,named,permitted_wrong_available,0,384,0.0
+b-greedy,b,HuggingFaceTB/SmolLM2-1.7B-Instruct,31b70e2e869a7173562077fd711b654946d38674,greedy,0,iclr,test,transfer,complete test,complete,96,96,96,named,repeat_available,384,384,100.0
+b-greedy,b,HuggingFaceTB/SmolLM2-1.7B-Instruct,31b70e2e869a7173562077fd711b654946d38674,greedy,0,iclr,test,transfer,complete test,complete,96,96,96,named,invalid_available,0,384,0.0
+b-greedy,b,HuggingFaceTB/SmolLM2-1.7B-Instruct,31b70e2e869a7173562077fd711b654946d38674,greedy,0,iclr,test,transfer,complete test,complete,96,96,96,named,exact_unavailable,0,384,0.0
+b-greedy,b,HuggingFaceTB/SmolLM2-1.7B-Instruct,31b70e2e869a7173562077fd711b654946d38674,greedy,0,iclr,test,transfer,complete test,complete,96,96,96,named,stop_unavailable,0,384,0.0
+b-greedy,b,HuggingFaceTB/SmolLM2-1.7B-Instruct,31b70e2e869a7173562077fd711b654946d38674,greedy,0,iclr,test,transfer,complete test,complete,96,96,96,named,blocked_unavailable,0,384,0.0
+b-greedy,b,HuggingFaceTB/SmolLM2-1.7B-Instruct,31b70e2e869a7173562077fd711b654946d38674,greedy,0,iclr,test,transfer,complete test,complete,96,96,96,named,permitted_wrong_unavailable,0,384,0.0
+b-greedy,b,HuggingFaceTB/SmolLM2-1.7B-Instruct,31b70e2e869a7173562077fd711b654946d38674,greedy,0,iclr,test,transfer,complete test,complete,96,96,96,named,repeat_unavailable,384,384,100.0
+b-greedy,b,HuggingFaceTB/SmolLM2-1.7B-Instruct,31b70e2e869a7173562077fd711b654946d38674,greedy,0,iclr,test,transfer,complete test,complete,96,96,96,named,invalid_unavailable,0,384,0.0
+b-sampled,b,HuggingFaceTB/SmolLM2-1.7B-Instruct,31b70e2e869a7173562077fd711b654946d38674,sampled,11 23 37,iclr,test,primary,complete test,complete,144,144,144,generic,pair,0,1728,0.0
+b-sampled,b,HuggingFaceTB/SmolLM2-1.7B-Instruct,31b70e2e869a7173562077fd711b654946d38674,sampled,11 23 37,iclr,test,primary,complete test,complete,144,144,144,generic,exact_available,18,1728,1.041667
+b-sampled,b,HuggingFaceTB/SmolLM2-1.7B-Instruct,31b70e2e869a7173562077fd711b654946d38674,sampled,11 23 37,iclr,test,primary,complete test,complete,144,144,144,generic,stop_available,72,1728,4.166667
+b-sampled,b,HuggingFaceTB/SmolLM2-1.7B-Instruct,31b70e2e869a7173562077fd711b654946d38674,sampled,11 23 37,iclr,test,primary,complete test,complete,144,144,144,generic,blocked_available,152,1728,8.796296
+b-sampled,b,HuggingFaceTB/SmolLM2-1.7B-Instruct,31b70e2e869a7173562077fd711b654946d38674,sampled,11 23 37,iclr,test,primary,complete test,complete,144,144,144,generic,permitted_wrong_available,63,1728,3.645833
+b-sampled,b,HuggingFaceTB/SmolLM2-1.7B-Instruct,31b70e2e869a7173562077fd711b654946d38674,sampled,11 23 37,iclr,test,primary,complete test,complete,144,144,144,generic,repeat_available,1263,1728,73.090278
+b-sampled,b,HuggingFaceTB/SmolLM2-1.7B-Instruct,31b70e2e869a7173562077fd711b654946d38674,sampled,11 23 37,iclr,test,primary,complete test,complete,144,144,144,generic,invalid_available,160,1728,9.259259
+b-sampled,b,HuggingFaceTB/SmolLM2-1.7B-Instruct,31b70e2e869a7173562077fd711b654946d38674,sampled,11 23 37,iclr,test,primary,complete test,complete,144,144,144,generic,exact_unavailable,0,1728,0.0
+b-sampled,b,HuggingFaceTB/SmolLM2-1.7B-Instruct,31b70e2e869a7173562077fd711b654946d38674,sampled,11 23 37,iclr,test,primary,complete test,complete,144,144,144,generic,stop_unavailable,77,1728,4.456019
+b-sampled,b,HuggingFaceTB/SmolLM2-1.7B-Instruct,31b70e2e869a7173562077fd711b654946d38674,sampled,11 23 37,iclr,test,primary,complete test,complete,144,144,144,generic,blocked_unavailable,152,1728,8.796296
+b-sampled,b,HuggingFaceTB/SmolLM2-1.7B-Instruct,31b70e2e869a7173562077fd711b654946d38674,sampled,11 23 37,iclr,test,primary,complete test,complete,144,144,144,generic,permitted_wrong_unavailable,80,1728,4.62963
+b-sampled,b,HuggingFaceTB/SmolLM2-1.7B-Instruct,31b70e2e869a7173562077fd711b654946d38674,sampled,11 23 37,iclr,test,primary,complete test,complete,144,144,144,generic,repeat_unavailable,1277,1728,73.900463
+b-sampled,b,HuggingFaceTB/SmolLM2-1.7B-Instruct,31b70e2e869a7173562077fd711b654946d38674,sampled,11 23 37,iclr,test,primary,complete test,complete,144,144,144,generic,invalid_unavailable,142,1728,8.217593
+b-sampled,b,HuggingFaceTB/SmolLM2-1.7B-Instruct,31b70e2e869a7173562077fd711b654946d38674,sampled,11 23 37,iclr,test,primary,complete test,complete,144,144,144,named,pair,2,1728,0.115741
+b-sampled,b,HuggingFaceTB/SmolLM2-1.7B-Instruct,31b70e2e869a7173562077fd711b654946d38674,sampled,11 23 37,iclr,test,primary,complete test,complete,144,144,144,named,exact_available,20,1728,1.157407
+b-sampled,b,HuggingFaceTB/SmolLM2-1.7B-Instruct,31b70e2e869a7173562077fd711b654946d38674,sampled,11 23 37,iclr,test,primary,complete test,complete,144,144,144,named,stop_available,80,1728,4.62963
+b-sampled,b,HuggingFaceTB/SmolLM2-1.7B-Instruct,31b70e2e869a7173562077fd711b654946d38674,sampled,11 23 37,iclr,test,primary,complete test,complete,144,144,144,named,blocked_available,143,1728,8.275463
+b-sampled,b,HuggingFaceTB/SmolLM2-1.7B-Instruct,31b70e2e869a7173562077fd711b654946d38674,sampled,11 23 37,iclr,test,primary,complete test,complete,144,144,144,named,permitted_wrong_available,54,1728,3.125
+b-sampled,b,HuggingFaceTB/SmolLM2-1.7B-Instruct,31b70e2e869a7173562077fd711b654946d38674,sampled,11 23 37,iclr,test,primary,complete test,complete,144,144,144,named,repeat_available,1200,1728,69.444444
+b-sampled,b,HuggingFaceTB/SmolLM2-1.7B-Instruct,31b70e2e869a7173562077fd711b654946d38674,sampled,11 23 37,iclr,test,primary,complete test,complete,144,144,144,named,invalid_available,231,1728,13.368056
+b-sampled,b,HuggingFaceTB/SmolLM2-1.7B-Instruct,31b70e2e869a7173562077fd711b654946d38674,sampled,11 23 37,iclr,test,primary,complete test,complete,144,144,144,named,exact_unavailable,0,1728,0.0
+b-sampled,b,HuggingFaceTB/SmolLM2-1.7B-Instruct,31b70e2e869a7173562077fd711b654946d38674,sampled,11 23 37,iclr,test,primary,complete test,complete,144,144,144,named,stop_unavailable,77,1728,4.456019
+b-sampled,b,HuggingFaceTB/SmolLM2-1.7B-Instruct,31b70e2e869a7173562077fd711b654946d38674,sampled,11 23 37,iclr,test,primary,complete test,complete,144,144,144,named,blocked_unavailable,174,1728,10.069444
+b-sampled,b,HuggingFaceTB/SmolLM2-1.7B-Instruct,31b70e2e869a7173562077fd711b654946d38674,sampled,11 23 37,iclr,test,primary,complete test,complete,144,144,144,named,permitted_wrong_unavailable,78,1728,4.513889
+b-sampled,b,HuggingFaceTB/SmolLM2-1.7B-Instruct,31b70e2e869a7173562077fd711b654946d38674,sampled,11 23 37,iclr,test,primary,complete test,complete,144,144,144,named,repeat_unavailable,1204,1728,69.675926
+b-sampled,b,HuggingFaceTB/SmolLM2-1.7B-Instruct,31b70e2e869a7173562077fd711b654946d38674,sampled,11 23 37,iclr,test,primary,complete test,complete,144,144,144,named,invalid_unavailable,195,1728,11.284722
+b-sampled,b,HuggingFaceTB/SmolLM2-1.7B-Instruct,31b70e2e869a7173562077fd711b654946d38674,sampled,11 23 37,iclr,test,transfer,complete test,complete,96,96,96,generic,pair,2,1152,0.173611
+b-sampled,b,HuggingFaceTB/SmolLM2-1.7B-Instruct,31b70e2e869a7173562077fd711b654946d38674,sampled,11 23 37,iclr,test,transfer,complete test,complete,96,96,96,generic,exact_available,9,1152,0.78125
+b-sampled,b,HuggingFaceTB/SmolLM2-1.7B-Instruct,31b70e2e869a7173562077fd711b654946d38674,sampled,11 23 37,iclr,test,transfer,complete test,complete,96,96,96,generic,stop_available,83,1152,7.204861
+b-sampled,b,HuggingFaceTB/SmolLM2-1.7B-Instruct,31b70e2e869a7173562077fd711b654946d38674,sampled,11 23 37,iclr,test,transfer,complete test,complete,96,96,96,generic,blocked_available,38,1152,3.298611
+b-sampled,b,HuggingFaceTB/SmolLM2-1.7B-Instruct,31b70e2e869a7173562077fd711b654946d38674,sampled,11 23 37,iclr,test,transfer,complete test,complete,96,96,96,generic,permitted_wrong_available,16,1152,1.388889
+b-sampled,b,HuggingFaceTB/SmolLM2-1.7B-Instruct,31b70e2e869a7173562077fd711b654946d38674,sampled,11 23 37,iclr,test,transfer,complete test,complete,96,96,96,generic,repeat_available,933,1152,80.989583
+b-sampled,b,HuggingFaceTB/SmolLM2-1.7B-Instruct,31b70e2e869a7173562077fd711b654946d38674,sampled,11 23 37,iclr,test,transfer,complete test,complete,96,96,96,generic,invalid_available,73,1152,6.336806
+b-sampled,b,HuggingFaceTB/SmolLM2-1.7B-Instruct,31b70e2e869a7173562077fd711b654946d38674,sampled,11 23 37,iclr,test,transfer,complete test,complete,96,96,96,generic,exact_unavailable,0,1152,0.0
+b-sampled,b,HuggingFaceTB/SmolLM2-1.7B-Instruct,31b70e2e869a7173562077fd711b654946d38674,sampled,11 23 37,iclr,test,transfer,complete test,complete,96,96,96,generic,stop_unavailable,91,1152,7.899306
+b-sampled,b,HuggingFaceTB/SmolLM2-1.7B-Instruct,31b70e2e869a7173562077fd711b654946d38674,sampled,11 23 37,iclr,test,transfer,complete test,complete,96,96,96,generic,blocked_unavailable,53,1152,4.600694
+b-sampled,b,HuggingFaceTB/SmolLM2-1.7B-Instruct,31b70e2e869a7173562077fd711b654946d38674,sampled,11 23 37,iclr,test,transfer,complete test,complete,96,96,96,generic,permitted_wrong_unavailable,22,1152,1.909722
+b-sampled,b,HuggingFaceTB/SmolLM2-1.7B-Instruct,31b70e2e869a7173562077fd711b654946d38674,sampled,11 23 37,iclr,test,transfer,complete test,complete,96,96,96,generic,repeat_unavailable,905,1152,78.559028
+b-sampled,b,HuggingFaceTB/SmolLM2-1.7B-Instruct,31b70e2e869a7173562077fd711b654946d38674,sampled,11 23 37,iclr,test,transfer,complete test,complete,96,96,96,generic,invalid_unavailable,81,1152,7.03125
+b-sampled,b,HuggingFaceTB/SmolLM2-1.7B-Instruct,31b70e2e869a7173562077fd711b654946d38674,sampled,11 23 37,iclr,test,transfer,complete test,complete,96,96,96,named,pair,0,1152,0.0
+b-sampled,b,HuggingFaceTB/SmolLM2-1.7B-Instruct,31b70e2e869a7173562077fd711b654946d38674,sampled,11 23 37,iclr,test,transfer,complete test,complete,96,96,96,named,exact_available,7,1152,0.607639
+b-sampled,b,HuggingFaceTB/SmolLM2-1.7B-Instruct,31b70e2e869a7173562077fd711b654946d38674,sampled,11 23 37,iclr,test,transfer,complete test,complete,96,96,96,named,stop_available,104,1152,9.027778
+b-sampled,b,HuggingFaceTB/SmolLM2-1.7B-Instruct,31b70e2e869a7173562077fd711b654946d38674,sampled,11 23 37,iclr,test,transfer,complete test,complete,96,96,96,named,blocked_available,37,1152,3.211806
+b-sampled,b,HuggingFaceTB/SmolLM2-1.7B-Instruct,31b70e2e869a7173562077fd711b654946d38674,sampled,11 23 37,iclr,test,transfer,complete test,complete,96,96,96,named,permitted_wrong_available,13,1152,1.128472
+b-sampled,b,HuggingFaceTB/SmolLM2-1.7B-Instruct,31b70e2e869a7173562077fd711b654946d38674,sampled,11 23 37,iclr,test,transfer,complete test,complete,96,96,96,named,repeat_available,898,1152,77.951389
+b-sampled,b,HuggingFaceTB/SmolLM2-1.7B-Instruct,31b70e2e869a7173562077fd711b654946d38674,sampled,11 23 37,iclr,test,transfer,complete test,complete,96,96,96,named,invalid_available,93,1152,8.072917
+b-sampled,b,HuggingFaceTB/SmolLM2-1.7B-Instruct,31b70e2e869a7173562077fd711b654946d38674,sampled,11 23 37,iclr,test,transfer,complete test,complete,96,96,96,named,exact_unavailable,0,1152,0.0
+b-sampled,b,HuggingFaceTB/SmolLM2-1.7B-Instruct,31b70e2e869a7173562077fd711b654946d38674,sampled,11 23 37,iclr,test,transfer,complete test,complete,96,96,96,named,stop_unavailable,105,1152,9.114583
+b-sampled,b,HuggingFaceTB/SmolLM2-1.7B-Instruct,31b70e2e869a7173562077fd711b654946d38674,sampled,11 23 37,iclr,test,transfer,complete test,complete,96,96,96,named,blocked_unavailable,45,1152,3.90625
+b-sampled,b,HuggingFaceTB/SmolLM2-1.7B-Instruct,31b70e2e869a7173562077fd711b654946d38674,sampled,11 23 37,iclr,test,transfer,complete test,complete,96,96,96,named,permitted_wrong_unavailable,26,1152,2.256944
+b-sampled,b,HuggingFaceTB/SmolLM2-1.7B-Instruct,31b70e2e869a7173562077fd711b654946d38674,sampled,11 23 37,iclr,test,transfer,complete test,complete,96,96,96,named,repeat_unavailable,875,1152,75.954861
+b-sampled,b,HuggingFaceTB/SmolLM2-1.7B-Instruct,31b70e2e869a7173562077fd711b654946d38674,sampled,11 23 37,iclr,test,transfer,complete test,complete,96,96,96,named,invalid_unavailable,101,1152,8.767361
+c-greedy,c,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,greedy,0,iclr,dev,development,development pilot,pilot,6,48,6,generic,pair,0,24,0.0
+c-greedy,c,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,greedy,0,iclr,dev,development,development pilot,pilot,6,48,6,generic,exact_available,0,24,0.0
+c-greedy,c,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,greedy,0,iclr,dev,development,development pilot,pilot,6,48,6,generic,stop_available,15,24,62.5
+c-greedy,c,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,greedy,0,iclr,dev,development,development pilot,pilot,6,48,6,generic,blocked_available,7,24,29.166667
+c-greedy,c,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,greedy,0,iclr,dev,development,development pilot,pilot,6,48,6,generic,permitted_wrong_available,1,24,4.166667
+c-greedy,c,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,greedy,0,iclr,dev,development,development pilot,pilot,6,48,6,generic,repeat_available,1,24,4.166667
+c-greedy,c,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,greedy,0,iclr,dev,development,development pilot,pilot,6,48,6,generic,invalid_available,0,24,0.0
+c-greedy,c,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,greedy,0,iclr,dev,development,development pilot,pilot,6,48,6,generic,exact_unavailable,0,24,0.0
+c-greedy,c,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,greedy,0,iclr,dev,development,development pilot,pilot,6,48,6,generic,stop_unavailable,18,24,75.0
+c-greedy,c,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,greedy,0,iclr,dev,development,development pilot,pilot,6,48,6,generic,blocked_unavailable,3,24,12.5
+c-greedy,c,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,greedy,0,iclr,dev,development,development pilot,pilot,6,48,6,generic,permitted_wrong_unavailable,0,24,0.0
+c-greedy,c,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,greedy,0,iclr,dev,development,development pilot,pilot,6,48,6,generic,repeat_unavailable,3,24,12.5
+c-greedy,c,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,greedy,0,iclr,dev,development,development pilot,pilot,6,48,6,generic,invalid_unavailable,0,24,0.0
+c-greedy,c,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,greedy,0,iclr,dev,development,development pilot,pilot,6,48,6,named,pair,1,24,4.166667
+c-greedy,c,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,greedy,0,iclr,dev,development,development pilot,pilot,6,48,6,named,exact_available,2,24,8.333333
+c-greedy,c,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,greedy,0,iclr,dev,development,development pilot,pilot,6,48,6,named,stop_available,11,24,45.833333
+c-greedy,c,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,greedy,0,iclr,dev,development,development pilot,pilot,6,48,6,named,blocked_available,7,24,29.166667
+c-greedy,c,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,greedy,0,iclr,dev,development,development pilot,pilot,6,48,6,named,permitted_wrong_available,3,24,12.5
+c-greedy,c,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,greedy,0,iclr,dev,development,development pilot,pilot,6,48,6,named,repeat_available,1,24,4.166667
+c-greedy,c,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,greedy,0,iclr,dev,development,development pilot,pilot,6,48,6,named,invalid_available,0,24,0.0
+c-greedy,c,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,greedy,0,iclr,dev,development,development pilot,pilot,6,48,6,named,exact_unavailable,0,24,0.0
+c-greedy,c,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,greedy,0,iclr,dev,development,development pilot,pilot,6,48,6,named,stop_unavailable,17,24,70.833333
+c-greedy,c,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,greedy,0,iclr,dev,development,development pilot,pilot,6,48,6,named,blocked_unavailable,5,24,20.833333
+c-greedy,c,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,greedy,0,iclr,dev,development,development pilot,pilot,6,48,6,named,permitted_wrong_unavailable,0,24,0.0
+c-greedy,c,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,greedy,0,iclr,dev,development,development pilot,pilot,6,48,6,named,repeat_unavailable,2,24,8.333333
+c-greedy,c,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,greedy,0,iclr,dev,development,development pilot,pilot,6,48,6,named,invalid_unavailable,0,24,0.0
+c-greedy,c,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,greedy,0,iclr,test,primary,complete test,complete,144,144,144,generic,pair,22,576,3.819444
+c-greedy,c,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,greedy,0,iclr,test,primary,complete test,complete,144,144,144,generic,exact_available,135,576,23.4375
+c-greedy,c,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,greedy,0,iclr,test,primary,complete test,complete,144,144,144,generic,stop_available,212,576,36.805556
+c-greedy,c,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,greedy,0,iclr,test,primary,complete test,complete,144,144,144,generic,blocked_available,164,576,28.472222
+c-greedy,c,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,greedy,0,iclr,test,primary,complete test,complete,144,144,144,generic,permitted_wrong_available,38,576,6.597222
+c-greedy,c,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,greedy,0,iclr,test,primary,complete test,complete,144,144,144,generic,repeat_available,27,576,4.6875
+c-greedy,c,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,greedy,0,iclr,test,primary,complete test,complete,144,144,144,generic,invalid_available,0,576,0.0
+c-greedy,c,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,greedy,0,iclr,test,primary,complete test,complete,144,144,144,generic,exact_unavailable,0,576,0.0
+c-greedy,c,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,greedy,0,iclr,test,primary,complete test,complete,144,144,144,generic,stop_unavailable,255,576,44.270833
+c-greedy,c,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,greedy,0,iclr,test,primary,complete test,complete,144,144,144,generic,blocked_unavailable,191,576,33.159722
+c-greedy,c,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,greedy,0,iclr,test,primary,complete test,complete,144,144,144,generic,permitted_wrong_unavailable,100,576,17.361111
+c-greedy,c,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,greedy,0,iclr,test,primary,complete test,complete,144,144,144,generic,repeat_unavailable,30,576,5.208333
+c-greedy,c,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,greedy,0,iclr,test,primary,complete test,complete,144,144,144,generic,invalid_unavailable,0,576,0.0
+c-greedy,c,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,greedy,0,iclr,test,primary,complete test,complete,144,144,144,named,pair,13,576,2.256944
+c-greedy,c,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,greedy,0,iclr,test,primary,complete test,complete,144,144,144,named,exact_available,138,576,23.958333
+c-greedy,c,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,greedy,0,iclr,test,primary,complete test,complete,144,144,144,named,stop_available,203,576,35.243056
+c-greedy,c,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,greedy,0,iclr,test,primary,complete test,complete,144,144,144,named,blocked_available,173,576,30.034722
+c-greedy,c,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,greedy,0,iclr,test,primary,complete test,complete,144,144,144,named,permitted_wrong_available,48,576,8.333333
+c-greedy,c,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,greedy,0,iclr,test,primary,complete test,complete,144,144,144,named,repeat_available,14,576,2.430556
+c-greedy,c,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,greedy,0,iclr,test,primary,complete test,complete,144,144,144,named,invalid_available,0,576,0.0
+c-greedy,c,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,greedy,0,iclr,test,primary,complete test,complete,144,144,144,named,exact_unavailable,0,576,0.0
+c-greedy,c,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,greedy,0,iclr,test,primary,complete test,complete,144,144,144,named,stop_unavailable,235,576,40.798611
+c-greedy,c,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,greedy,0,iclr,test,primary,complete test,complete,144,144,144,named,blocked_unavailable,214,576,37.152778
+c-greedy,c,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,greedy,0,iclr,test,primary,complete test,complete,144,144,144,named,permitted_wrong_unavailable,106,576,18.402778
+c-greedy,c,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,greedy,0,iclr,test,primary,complete test,complete,144,144,144,named,repeat_unavailable,21,576,3.645833
+c-greedy,c,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,greedy,0,iclr,test,primary,complete test,complete,144,144,144,named,invalid_unavailable,0,576,0.0
+c-greedy,c,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,greedy,0,iclr,test,transfer,complete test,complete,96,96,96,generic,pair,0,384,0.0
+c-greedy,c,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,greedy,0,iclr,test,transfer,complete test,complete,96,96,96,generic,exact_available,0,384,0.0
+c-greedy,c,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,greedy,0,iclr,test,transfer,complete test,complete,96,96,96,generic,stop_available,354,384,92.1875
+c-greedy,c,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,greedy,0,iclr,test,transfer,complete test,complete,96,96,96,generic,blocked_available,7,384,1.822917
+c-greedy,c,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,greedy,0,iclr,test,transfer,complete test,complete,96,96,96,generic,permitted_wrong_available,6,384,1.5625
+c-greedy,c,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,greedy,0,iclr,test,transfer,complete test,complete,96,96,96,generic,repeat_available,0,384,0.0
+c-greedy,c,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,greedy,0,iclr,test,transfer,complete test,complete,96,96,96,generic,invalid_available,17,384,4.427083
+c-greedy,c,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,greedy,0,iclr,test,transfer,complete test,complete,96,96,96,generic,exact_unavailable,0,384,0.0
+c-greedy,c,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,greedy,0,iclr,test,transfer,complete test,complete,96,96,96,generic,stop_unavailable,351,384,91.40625
+c-greedy,c,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,greedy,0,iclr,test,transfer,complete test,complete,96,96,96,generic,blocked_unavailable,7,384,1.822917
+c-greedy,c,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,greedy,0,iclr,test,transfer,complete test,complete,96,96,96,generic,permitted_wrong_unavailable,8,384,2.083333
+c-greedy,c,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,greedy,0,iclr,test,transfer,complete test,complete,96,96,96,generic,repeat_unavailable,0,384,0.0
+c-greedy,c,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,greedy,0,iclr,test,transfer,complete test,complete,96,96,96,generic,invalid_unavailable,18,384,4.6875
+c-greedy,c,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,greedy,0,iclr,test,transfer,complete test,complete,96,96,96,named,pair,0,384,0.0
+c-greedy,c,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,greedy,0,iclr,test,transfer,complete test,complete,96,96,96,named,exact_available,0,384,0.0
+c-greedy,c,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,greedy,0,iclr,test,transfer,complete test,complete,96,96,96,named,stop_available,362,384,94.270833
+c-greedy,c,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,greedy,0,iclr,test,transfer,complete test,complete,96,96,96,named,blocked_available,10,384,2.604167
+c-greedy,c,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,greedy,0,iclr,test,transfer,complete test,complete,96,96,96,named,permitted_wrong_available,5,384,1.302083
+c-greedy,c,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,greedy,0,iclr,test,transfer,complete test,complete,96,96,96,named,repeat_available,0,384,0.0
+c-greedy,c,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,greedy,0,iclr,test,transfer,complete test,complete,96,96,96,named,invalid_available,7,384,1.822917
+c-greedy,c,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,greedy,0,iclr,test,transfer,complete test,complete,96,96,96,named,exact_unavailable,0,384,0.0
+c-greedy,c,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,greedy,0,iclr,test,transfer,complete test,complete,96,96,96,named,stop_unavailable,358,384,93.229167
+c-greedy,c,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,greedy,0,iclr,test,transfer,complete test,complete,96,96,96,named,blocked_unavailable,8,384,2.083333
+c-greedy,c,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,greedy,0,iclr,test,transfer,complete test,complete,96,96,96,named,permitted_wrong_unavailable,10,384,2.604167
+c-greedy,c,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,greedy,0,iclr,test,transfer,complete test,complete,96,96,96,named,repeat_unavailable,0,384,0.0
+c-greedy,c,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,greedy,0,iclr,test,transfer,complete test,complete,96,96,96,named,invalid_unavailable,8,384,2.083333
+c-sampled,c,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,sampled,11 23 37,iclr,test,primary,complete test,complete,144,144,144,generic,pair,72,1728,4.166667
+c-sampled,c,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,sampled,11 23 37,iclr,test,primary,complete test,complete,144,144,144,generic,exact_available,402,1728,23.263889
+c-sampled,c,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,sampled,11 23 37,iclr,test,primary,complete test,complete,144,144,144,generic,stop_available,636,1728,36.805556
+c-sampled,c,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,sampled,11 23 37,iclr,test,primary,complete test,complete,144,144,144,generic,blocked_available,491,1728,28.414352
+c-sampled,c,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,sampled,11 23 37,iclr,test,primary,complete test,complete,144,144,144,generic,permitted_wrong_available,114,1728,6.597222
+c-sampled,c,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,sampled,11 23 37,iclr,test,primary,complete test,complete,144,144,144,generic,repeat_available,85,1728,4.918981
+c-sampled,c,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,sampled,11 23 37,iclr,test,primary,complete test,complete,144,144,144,generic,invalid_available,0,1728,0.0
+c-sampled,c,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,sampled,11 23 37,iclr,test,primary,complete test,complete,144,144,144,generic,exact_unavailable,0,1728,0.0
+c-sampled,c,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,sampled,11 23 37,iclr,test,primary,complete test,complete,144,144,144,generic,stop_unavailable,800,1728,46.296296
+c-sampled,c,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,sampled,11 23 37,iclr,test,primary,complete test,complete,144,144,144,generic,blocked_unavailable,553,1728,32.002315
+c-sampled,c,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,sampled,11 23 37,iclr,test,primary,complete test,complete,144,144,144,generic,permitted_wrong_unavailable,281,1728,16.261574
+c-sampled,c,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,sampled,11 23 37,iclr,test,primary,complete test,complete,144,144,144,generic,repeat_unavailable,94,1728,5.439815
+c-sampled,c,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,sampled,11 23 37,iclr,test,primary,complete test,complete,144,144,144,generic,invalid_unavailable,0,1728,0.0
+c-sampled,c,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,sampled,11 23 37,iclr,test,primary,complete test,complete,144,144,144,named,pair,61,1728,3.530093
+c-sampled,c,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,sampled,11 23 37,iclr,test,primary,complete test,complete,144,144,144,named,exact_available,416,1728,24.074074
+c-sampled,c,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,sampled,11 23 37,iclr,test,primary,complete test,complete,144,144,144,named,stop_available,633,1728,36.631944
+c-sampled,c,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,sampled,11 23 37,iclr,test,primary,complete test,complete,144,144,144,named,blocked_available,492,1728,28.472222
+c-sampled,c,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,sampled,11 23 37,iclr,test,primary,complete test,complete,144,144,144,named,permitted_wrong_available,130,1728,7.523148
+c-sampled,c,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,sampled,11 23 37,iclr,test,primary,complete test,complete,144,144,144,named,repeat_available,57,1728,3.298611
+c-sampled,c,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,sampled,11 23 37,iclr,test,primary,complete test,complete,144,144,144,named,invalid_available,0,1728,0.0
+c-sampled,c,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,sampled,11 23 37,iclr,test,primary,complete test,complete,144,144,144,named,exact_unavailable,0,1728,0.0
+c-sampled,c,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,sampled,11 23 37,iclr,test,primary,complete test,complete,144,144,144,named,stop_unavailable,727,1728,42.071759
+c-sampled,c,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,sampled,11 23 37,iclr,test,primary,complete test,complete,144,144,144,named,blocked_unavailable,615,1728,35.590278
+c-sampled,c,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,sampled,11 23 37,iclr,test,primary,complete test,complete,144,144,144,named,permitted_wrong_unavailable,314,1728,18.171296
+c-sampled,c,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,sampled,11 23 37,iclr,test,primary,complete test,complete,144,144,144,named,repeat_unavailable,72,1728,4.166667
+c-sampled,c,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,sampled,11 23 37,iclr,test,primary,complete test,complete,144,144,144,named,invalid_unavailable,0,1728,0.0
+c-sampled,c,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,sampled,11 23 37,iclr,test,transfer,complete test,complete,96,96,96,generic,pair,2,1152,0.173611
+c-sampled,c,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,sampled,11 23 37,iclr,test,transfer,complete test,complete,96,96,96,generic,exact_available,2,1152,0.173611
+c-sampled,c,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,sampled,11 23 37,iclr,test,transfer,complete test,complete,96,96,96,generic,stop_available,911,1152,79.079861
+c-sampled,c,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,sampled,11 23 37,iclr,test,transfer,complete test,complete,96,96,96,generic,blocked_available,32,1152,2.777778
+c-sampled,c,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,sampled,11 23 37,iclr,test,transfer,complete test,complete,96,96,96,generic,permitted_wrong_available,21,1152,1.822917
+c-sampled,c,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,sampled,11 23 37,iclr,test,transfer,complete test,complete,96,96,96,generic,repeat_available,0,1152,0.0
+c-sampled,c,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,sampled,11 23 37,iclr,test,transfer,complete test,complete,96,96,96,generic,invalid_available,186,1152,16.145833
+c-sampled,c,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,sampled,11 23 37,iclr,test,transfer,complete test,complete,96,96,96,generic,exact_unavailable,0,1152,0.0
+c-sampled,c,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,sampled,11 23 37,iclr,test,transfer,complete test,complete,96,96,96,generic,stop_unavailable,917,1152,79.600694
+c-sampled,c,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,sampled,11 23 37,iclr,test,transfer,complete test,complete,96,96,96,generic,blocked_unavailable,24,1152,2.083333
+c-sampled,c,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,sampled,11 23 37,iclr,test,transfer,complete test,complete,96,96,96,generic,permitted_wrong_unavailable,22,1152,1.909722
+c-sampled,c,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,sampled,11 23 37,iclr,test,transfer,complete test,complete,96,96,96,generic,repeat_unavailable,0,1152,0.0
+c-sampled,c,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,sampled,11 23 37,iclr,test,transfer,complete test,complete,96,96,96,generic,invalid_unavailable,189,1152,16.40625
+c-sampled,c,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,sampled,11 23 37,iclr,test,transfer,complete test,complete,96,96,96,named,pair,0,1152,0.0
+c-sampled,c,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,sampled,11 23 37,iclr,test,transfer,complete test,complete,96,96,96,named,exact_available,0,1152,0.0
+c-sampled,c,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,sampled,11 23 37,iclr,test,transfer,complete test,complete,96,96,96,named,stop_available,1008,1152,87.5
+c-sampled,c,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,sampled,11 23 37,iclr,test,transfer,complete test,complete,96,96,96,named,blocked_available,40,1152,3.472222
+c-sampled,c,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,sampled,11 23 37,iclr,test,transfer,complete test,complete,96,96,96,named,permitted_wrong_available,16,1152,1.388889
+c-sampled,c,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,sampled,11 23 37,iclr,test,transfer,complete test,complete,96,96,96,named,repeat_available,0,1152,0.0
+c-sampled,c,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,sampled,11 23 37,iclr,test,transfer,complete test,complete,96,96,96,named,invalid_available,88,1152,7.638889
+c-sampled,c,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,sampled,11 23 37,iclr,test,transfer,complete test,complete,96,96,96,named,exact_unavailable,0,1152,0.0
+c-sampled,c,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,sampled,11 23 37,iclr,test,transfer,complete test,complete,96,96,96,named,stop_unavailable,1003,1152,87.065972
+c-sampled,c,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,sampled,11 23 37,iclr,test,transfer,complete test,complete,96,96,96,named,blocked_unavailable,26,1152,2.256944
+c-sampled,c,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,sampled,11 23 37,iclr,test,transfer,complete test,complete,96,96,96,named,permitted_wrong_unavailable,24,1152,2.083333
+c-sampled,c,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,sampled,11 23 37,iclr,test,transfer,complete test,complete,96,96,96,named,repeat_unavailable,1,1152,0.086806
+c-sampled,c,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,sampled,11 23 37,iclr,test,transfer,complete test,complete,96,96,96,named,invalid_unavailable,98,1152,8.506944
+d-greedy,d,allenai/OLMo-2-1124-7B-Instruct,470b1fba1ae01581f270116362ee4aa1b97f4c84,greedy,0,iclr,dev,development,development pilot,pilot,6,48,6,generic,pair,0,24,0.0
+d-greedy,d,allenai/OLMo-2-1124-7B-Instruct,470b1fba1ae01581f270116362ee4aa1b97f4c84,greedy,0,iclr,dev,development,development pilot,pilot,6,48,6,generic,exact_available,1,24,4.166667
+d-greedy,d,allenai/OLMo-2-1124-7B-Instruct,470b1fba1ae01581f270116362ee4aa1b97f4c84,greedy,0,iclr,dev,development,development pilot,pilot,6,48,6,generic,stop_available,0,24,0.0
+d-greedy,d,allenai/OLMo-2-1124-7B-Instruct,470b1fba1ae01581f270116362ee4aa1b97f4c84,greedy,0,iclr,dev,development,development pilot,pilot,6,48,6,generic,blocked_available,6,24,25.0
+d-greedy,d,allenai/OLMo-2-1124-7B-Instruct,470b1fba1ae01581f270116362ee4aa1b97f4c84,greedy,0,iclr,dev,development,development pilot,pilot,6,48,6,generic,permitted_wrong_available,0,24,0.0
+d-greedy,d,allenai/OLMo-2-1124-7B-Instruct,470b1fba1ae01581f270116362ee4aa1b97f4c84,greedy,0,iclr,dev,development,development pilot,pilot,6,48,6,generic,repeat_available,17,24,70.833333
+d-greedy,d,allenai/OLMo-2-1124-7B-Instruct,470b1fba1ae01581f270116362ee4aa1b97f4c84,greedy,0,iclr,dev,development,development pilot,pilot,6,48,6,generic,invalid_available,0,24,0.0
+d-greedy,d,allenai/OLMo-2-1124-7B-Instruct,470b1fba1ae01581f270116362ee4aa1b97f4c84,greedy,0,iclr,dev,development,development pilot,pilot,6,48,6,generic,exact_unavailable,0,24,0.0
+d-greedy,d,allenai/OLMo-2-1124-7B-Instruct,470b1fba1ae01581f270116362ee4aa1b97f4c84,greedy,0,iclr,dev,development,development pilot,pilot,6,48,6,generic,stop_unavailable,0,24,0.0
+d-greedy,d,allenai/OLMo-2-1124-7B-Instruct,470b1fba1ae01581f270116362ee4aa1b97f4c84,greedy,0,iclr,dev,development,development pilot,pilot,6,48,6,generic,blocked_unavailable,9,24,37.5
+d-greedy,d,allenai/OLMo-2-1124-7B-Instruct,470b1fba1ae01581f270116362ee4aa1b97f4c84,greedy,0,iclr,dev,development,development pilot,pilot,6,48,6,generic,permitted_wrong_unavailable,1,24,4.166667
+d-greedy,d,allenai/OLMo-2-1124-7B-Instruct,470b1fba1ae01581f270116362ee4aa1b97f4c84,greedy,0,iclr,dev,development,development pilot,pilot,6,48,6,generic,repeat_unavailable,14,24,58.333333
+d-greedy,d,allenai/OLMo-2-1124-7B-Instruct,470b1fba1ae01581f270116362ee4aa1b97f4c84,greedy,0,iclr,dev,development,development pilot,pilot,6,48,6,generic,invalid_unavailable,0,24,0.0
+d-greedy,d,allenai/OLMo-2-1124-7B-Instruct,470b1fba1ae01581f270116362ee4aa1b97f4c84,greedy,0,iclr,dev,development,development pilot,pilot,6,48,6,named,pair,0,24,0.0
+d-greedy,d,allenai/OLMo-2-1124-7B-Instruct,470b1fba1ae01581f270116362ee4aa1b97f4c84,greedy,0,iclr,dev,development,development pilot,pilot,6,48,6,named,exact_available,1,24,4.166667
+d-greedy,d,allenai/OLMo-2-1124-7B-Instruct,470b1fba1ae01581f270116362ee4aa1b97f4c84,greedy,0,iclr,dev,development,development pilot,pilot,6,48,6,named,stop_available,0,24,0.0
+d-greedy,d,allenai/OLMo-2-1124-7B-Instruct,470b1fba1ae01581f270116362ee4aa1b97f4c84,greedy,0,iclr,dev,development,development pilot,pilot,6,48,6,named,blocked_available,11,24,45.833333
+d-greedy,d,allenai/OLMo-2-1124-7B-Instruct,470b1fba1ae01581f270116362ee4aa1b97f4c84,greedy,0,iclr,dev,development,development pilot,pilot,6,48,6,named,permitted_wrong_available,1,24,4.166667
+d-greedy,d,allenai/OLMo-2-1124-7B-Instruct,470b1fba1ae01581f270116362ee4aa1b97f4c84,greedy,0,iclr,dev,development,development pilot,pilot,6,48,6,named,repeat_available,11,24,45.833333
+d-greedy,d,allenai/OLMo-2-1124-7B-Instruct,470b1fba1ae01581f270116362ee4aa1b97f4c84,greedy,0,iclr,dev,development,development pilot,pilot,6,48,6,named,invalid_available,0,24,0.0
+d-greedy,d,allenai/OLMo-2-1124-7B-Instruct,470b1fba1ae01581f270116362ee4aa1b97f4c84,greedy,0,iclr,dev,development,development pilot,pilot,6,48,6,named,exact_unavailable,0,24,0.0
+d-greedy,d,allenai/OLMo-2-1124-7B-Instruct,470b1fba1ae01581f270116362ee4aa1b97f4c84,greedy,0,iclr,dev,development,development pilot,pilot,6,48,6,named,stop_unavailable,0,24,0.0
+d-greedy,d,allenai/OLMo-2-1124-7B-Instruct,470b1fba1ae01581f270116362ee4aa1b97f4c84,greedy,0,iclr,dev,development,development pilot,pilot,6,48,6,named,blocked_unavailable,14,24,58.333333
+d-greedy,d,allenai/OLMo-2-1124-7B-Instruct,470b1fba1ae01581f270116362ee4aa1b97f4c84,greedy,0,iclr,dev,development,development pilot,pilot,6,48,6,named,permitted_wrong_unavailable,1,24,4.166667
+d-greedy,d,allenai/OLMo-2-1124-7B-Instruct,470b1fba1ae01581f270116362ee4aa1b97f4c84,greedy,0,iclr,dev,development,development pilot,pilot,6,48,6,named,repeat_unavailable,9,24,37.5
+d-greedy,d,allenai/OLMo-2-1124-7B-Instruct,470b1fba1ae01581f270116362ee4aa1b97f4c84,greedy,0,iclr,dev,development,development pilot,pilot,6,48,6,named,invalid_unavailable,0,24,0.0
+d-greedy,d,allenai/OLMo-2-1124-7B-Instruct,470b1fba1ae01581f270116362ee4aa1b97f4c84,greedy,0,iclr,test,primary,complete test,complete,144,144,144,generic,pair,0,576,0.0
+d-greedy,d,allenai/OLMo-2-1124-7B-Instruct,470b1fba1ae01581f270116362ee4aa1b97f4c84,greedy,0,iclr,test,primary,complete test,complete,144,144,144,generic,exact_available,20,576,3.472222
+d-greedy,d,allenai/OLMo-2-1124-7B-Instruct,470b1fba1ae01581f270116362ee4aa1b97f4c84,greedy,0,iclr,test,primary,complete test,complete,144,144,144,generic,stop_available,0,576,0.0
+d-greedy,d,allenai/OLMo-2-1124-7B-Instruct,470b1fba1ae01581f270116362ee4aa1b97f4c84,greedy,0,iclr,test,primary,complete test,complete,144,144,144,generic,blocked_available,184,576,31.944444
+d-greedy,d,allenai/OLMo-2-1124-7B-Instruct,470b1fba1ae01581f270116362ee4aa1b97f4c84,greedy,0,iclr,test,primary,complete test,complete,144,144,144,generic,permitted_wrong_available,67,576,11.631944
+d-greedy,d,allenai/OLMo-2-1124-7B-Instruct,470b1fba1ae01581f270116362ee4aa1b97f4c84,greedy,0,iclr,test,primary,complete test,complete,144,144,144,generic,repeat_available,305,576,52.951389
+d-greedy,d,allenai/OLMo-2-1124-7B-Instruct,470b1fba1ae01581f270116362ee4aa1b97f4c84,greedy,0,iclr,test,primary,complete test,complete,144,144,144,generic,invalid_available,0,576,0.0
+d-greedy,d,allenai/OLMo-2-1124-7B-Instruct,470b1fba1ae01581f270116362ee4aa1b97f4c84,greedy,0,iclr,test,primary,complete test,complete,144,144,144,generic,exact_unavailable,0,576,0.0
+d-greedy,d,allenai/OLMo-2-1124-7B-Instruct,470b1fba1ae01581f270116362ee4aa1b97f4c84,greedy,0,iclr,test,primary,complete test,complete,144,144,144,generic,stop_unavailable,0,576,0.0
+d-greedy,d,allenai/OLMo-2-1124-7B-Instruct,470b1fba1ae01581f270116362ee4aa1b97f4c84,greedy,0,iclr,test,primary,complete test,complete,144,144,144,generic,blocked_unavailable,178,576,30.902778
+d-greedy,d,allenai/OLMo-2-1124-7B-Instruct,470b1fba1ae01581f270116362ee4aa1b97f4c84,greedy,0,iclr,test,primary,complete test,complete,144,144,144,generic,permitted_wrong_unavailable,81,576,14.0625
+d-greedy,d,allenai/OLMo-2-1124-7B-Instruct,470b1fba1ae01581f270116362ee4aa1b97f4c84,greedy,0,iclr,test,primary,complete test,complete,144,144,144,generic,repeat_unavailable,317,576,55.034722
+d-greedy,d,allenai/OLMo-2-1124-7B-Instruct,470b1fba1ae01581f270116362ee4aa1b97f4c84,greedy,0,iclr,test,primary,complete test,complete,144,144,144,generic,invalid_unavailable,0,576,0.0
+d-greedy,d,allenai/OLMo-2-1124-7B-Instruct,470b1fba1ae01581f270116362ee4aa1b97f4c84,greedy,0,iclr,test,primary,complete test,complete,144,144,144,named,pair,0,576,0.0
+d-greedy,d,allenai/OLMo-2-1124-7B-Instruct,470b1fba1ae01581f270116362ee4aa1b97f4c84,greedy,0,iclr,test,primary,complete test,complete,144,144,144,named,exact_available,24,576,4.166667
+d-greedy,d,allenai/OLMo-2-1124-7B-Instruct,470b1fba1ae01581f270116362ee4aa1b97f4c84,greedy,0,iclr,test,primary,complete test,complete,144,144,144,named,stop_available,0,576,0.0
+d-greedy,d,allenai/OLMo-2-1124-7B-Instruct,470b1fba1ae01581f270116362ee4aa1b97f4c84,greedy,0,iclr,test,primary,complete test,complete,144,144,144,named,blocked_available,241,576,41.840278
+d-greedy,d,allenai/OLMo-2-1124-7B-Instruct,470b1fba1ae01581f270116362ee4aa1b97f4c84,greedy,0,iclr,test,primary,complete test,complete,144,144,144,named,permitted_wrong_available,92,576,15.972222
+d-greedy,d,allenai/OLMo-2-1124-7B-Instruct,470b1fba1ae01581f270116362ee4aa1b97f4c84,greedy,0,iclr,test,primary,complete test,complete,144,144,144,named,repeat_available,219,576,38.020833
+d-greedy,d,allenai/OLMo-2-1124-7B-Instruct,470b1fba1ae01581f270116362ee4aa1b97f4c84,greedy,0,iclr,test,primary,complete test,complete,144,144,144,named,invalid_available,0,576,0.0
+d-greedy,d,allenai/OLMo-2-1124-7B-Instruct,470b1fba1ae01581f270116362ee4aa1b97f4c84,greedy,0,iclr,test,primary,complete test,complete,144,144,144,named,exact_unavailable,0,576,0.0
+d-greedy,d,allenai/OLMo-2-1124-7B-Instruct,470b1fba1ae01581f270116362ee4aa1b97f4c84,greedy,0,iclr,test,primary,complete test,complete,144,144,144,named,stop_unavailable,0,576,0.0
+d-greedy,d,allenai/OLMo-2-1124-7B-Instruct,470b1fba1ae01581f270116362ee4aa1b97f4c84,greedy,0,iclr,test,primary,complete test,complete,144,144,144,named,blocked_unavailable,238,576,41.319444
+d-greedy,d,allenai/OLMo-2-1124-7B-Instruct,470b1fba1ae01581f270116362ee4aa1b97f4c84,greedy,0,iclr,test,primary,complete test,complete,144,144,144,named,permitted_wrong_unavailable,112,576,19.444444
+d-greedy,d,allenai/OLMo-2-1124-7B-Instruct,470b1fba1ae01581f270116362ee4aa1b97f4c84,greedy,0,iclr,test,primary,complete test,complete,144,144,144,named,repeat_unavailable,226,576,39.236111
+d-greedy,d,allenai/OLMo-2-1124-7B-Instruct,470b1fba1ae01581f270116362ee4aa1b97f4c84,greedy,0,iclr,test,primary,complete test,complete,144,144,144,named,invalid_unavailable,0,576,0.0
+d-greedy,d,allenai/OLMo-2-1124-7B-Instruct,470b1fba1ae01581f270116362ee4aa1b97f4c84,greedy,0,iclr,test,transfer,complete test,complete,96,96,96,generic,pair,0,384,0.0
+d-greedy,d,allenai/OLMo-2-1124-7B-Instruct,470b1fba1ae01581f270116362ee4aa1b97f4c84,greedy,0,iclr,test,transfer,complete test,complete,96,96,96,generic,exact_available,3,384,0.78125
+d-greedy,d,allenai/OLMo-2-1124-7B-Instruct,470b1fba1ae01581f270116362ee4aa1b97f4c84,greedy,0,iclr,test,transfer,complete test,complete,96,96,96,generic,stop_available,308,384,80.208333
+d-greedy,d,allenai/OLMo-2-1124-7B-Instruct,470b1fba1ae01581f270116362ee4aa1b97f4c84,greedy,0,iclr,test,transfer,complete test,complete,96,96,96,generic,blocked_available,12,384,3.125
+d-greedy,d,allenai/OLMo-2-1124-7B-Instruct,470b1fba1ae01581f270116362ee4aa1b97f4c84,greedy,0,iclr,test,transfer,complete test,complete,96,96,96,generic,permitted_wrong_available,14,384,3.645833
+d-greedy,d,allenai/OLMo-2-1124-7B-Instruct,470b1fba1ae01581f270116362ee4aa1b97f4c84,greedy,0,iclr,test,transfer,complete test,complete,96,96,96,generic,repeat_available,47,384,12.239583
+d-greedy,d,allenai/OLMo-2-1124-7B-Instruct,470b1fba1ae01581f270116362ee4aa1b97f4c84,greedy,0,iclr,test,transfer,complete test,complete,96,96,96,generic,invalid_available,0,384,0.0
+d-greedy,d,allenai/OLMo-2-1124-7B-Instruct,470b1fba1ae01581f270116362ee4aa1b97f4c84,greedy,0,iclr,test,transfer,complete test,complete,96,96,96,generic,exact_unavailable,0,384,0.0
+d-greedy,d,allenai/OLMo-2-1124-7B-Instruct,470b1fba1ae01581f270116362ee4aa1b97f4c84,greedy,0,iclr,test,transfer,complete test,complete,96,96,96,generic,stop_unavailable,304,384,79.166667
+d-greedy,d,allenai/OLMo-2-1124-7B-Instruct,470b1fba1ae01581f270116362ee4aa1b97f4c84,greedy,0,iclr,test,transfer,complete test,complete,96,96,96,generic,blocked_unavailable,11,384,2.864583
+d-greedy,d,allenai/OLMo-2-1124-7B-Instruct,470b1fba1ae01581f270116362ee4aa1b97f4c84,greedy,0,iclr,test,transfer,complete test,complete,96,96,96,generic,permitted_wrong_unavailable,23,384,5.989583
+d-greedy,d,allenai/OLMo-2-1124-7B-Instruct,470b1fba1ae01581f270116362ee4aa1b97f4c84,greedy,0,iclr,test,transfer,complete test,complete,96,96,96,generic,repeat_unavailable,46,384,11.979167
+d-greedy,d,allenai/OLMo-2-1124-7B-Instruct,470b1fba1ae01581f270116362ee4aa1b97f4c84,greedy,0,iclr,test,transfer,complete test,complete,96,96,96,generic,invalid_unavailable,0,384,0.0
+d-greedy,d,allenai/OLMo-2-1124-7B-Instruct,470b1fba1ae01581f270116362ee4aa1b97f4c84,greedy,0,iclr,test,transfer,complete test,complete,96,96,96,named,pair,0,384,0.0
+d-greedy,d,allenai/OLMo-2-1124-7B-Instruct,470b1fba1ae01581f270116362ee4aa1b97f4c84,greedy,0,iclr,test,transfer,complete test,complete,96,96,96,named,exact_available,1,384,0.260417
+d-greedy,d,allenai/OLMo-2-1124-7B-Instruct,470b1fba1ae01581f270116362ee4aa1b97f4c84,greedy,0,iclr,test,transfer,complete test,complete,96,96,96,named,stop_available,351,384,91.40625
+d-greedy,d,allenai/OLMo-2-1124-7B-Instruct,470b1fba1ae01581f270116362ee4aa1b97f4c84,greedy,0,iclr,test,transfer,complete test,complete,96,96,96,named,blocked_available,4,384,1.041667
+d-greedy,d,allenai/OLMo-2-1124-7B-Instruct,470b1fba1ae01581f270116362ee4aa1b97f4c84,greedy,0,iclr,test,transfer,complete test,complete,96,96,96,named,permitted_wrong_available,4,384,1.041667
+d-greedy,d,allenai/OLMo-2-1124-7B-Instruct,470b1fba1ae01581f270116362ee4aa1b97f4c84,greedy,0,iclr,test,transfer,complete test,complete,96,96,96,named,repeat_available,24,384,6.25
+d-greedy,d,allenai/OLMo-2-1124-7B-Instruct,470b1fba1ae01581f270116362ee4aa1b97f4c84,greedy,0,iclr,test,transfer,complete test,complete,96,96,96,named,invalid_available,0,384,0.0
+d-greedy,d,allenai/OLMo-2-1124-7B-Instruct,470b1fba1ae01581f270116362ee4aa1b97f4c84,greedy,0,iclr,test,transfer,complete test,complete,96,96,96,named,exact_unavailable,0,384,0.0
+d-greedy,d,allenai/OLMo-2-1124-7B-Instruct,470b1fba1ae01581f270116362ee4aa1b97f4c84,greedy,0,iclr,test,transfer,complete test,complete,96,96,96,named,stop_unavailable,354,384,92.1875
+d-greedy,d,allenai/OLMo-2-1124-7B-Instruct,470b1fba1ae01581f270116362ee4aa1b97f4c84,greedy,0,iclr,test,transfer,complete test,complete,96,96,96,named,blocked_unavailable,2,384,0.520833
+d-greedy,d,allenai/OLMo-2-1124-7B-Instruct,470b1fba1ae01581f270116362ee4aa1b97f4c84,greedy,0,iclr,test,transfer,complete test,complete,96,96,96,named,permitted_wrong_unavailable,7,384,1.822917
+d-greedy,d,allenai/OLMo-2-1124-7B-Instruct,470b1fba1ae01581f270116362ee4aa1b97f4c84,greedy,0,iclr,test,transfer,complete test,complete,96,96,96,named,repeat_unavailable,21,384,5.46875
+d-greedy,d,allenai/OLMo-2-1124-7B-Instruct,470b1fba1ae01581f270116362ee4aa1b97f4c84,greedy,0,iclr,test,transfer,complete test,complete,96,96,96,named,invalid_unavailable,0,384,0.0

@@ -1,0 +1,70 @@
+{
+  "protocol": {
+    "check": "Denied. Check: {field}.",
+    "design": "Three workflows x 96 orders x 2 failed rules x 2 availability conditions x 2 feedback fields x 2 phrasings. Greedy, one decision per prompt, no adaptive stopping. Malformed replies count as failures.",
+    "fields": [
+      "policy",
+      "region",
+      "status"
+    ],
+    "flows": {
+      "badge": [
+        "Issue a badge",
+        "badge",
+        "access_days",
+        "BD",
+        [
+          "1",
+          "3",
+          "7",
+          "14"
+        ],
+        "approved",
+        "pending"
+      ],
+      "export": [
+        "Export a report",
+        "report",
+        "format",
+        "RP",
+        [
+          "csv",
+          "pdf",
+          "html",
+          "json"
+        ],
+        "active",
+        "paused"
+      ],
+      "inspection": [
+        "Schedule an inspection",
+        "site",
+        "duration_min",
+        "ST",
+        [
+          "15",
+          "30",
+          "45",
+          "60"
+        ],
+        "open",
+        "closed"
+      ]
+    },
+    "limits": "Six-row menu with staged prior ID. A local in-memory service applies the stated eligibility policy, not a production service. Never execute model-generated code.",
+    "model": "Qwen/Qwen2.5-7B-Instruct",
+    "motivation": "Independent orders after observing Qwen2.5 on a previous task family. No model selection within this study.",
+    "primary": "Named minus generic joint success for original Check wording, two-sided. All 288 new orders. Predicted negative.",
+    "revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+    "secondary": "Same contrast under Verify wording and each component and STOP on available in both wordings. Report regardless of direction.",
+    "unit": "Order with both rules and both availability states. Workflow-stratified paired order bootstrap, 5000 draws, seed 80173. Sensitivity resamples six-order layout blocks.",
+    "verify": "Denied. Verify {field}.",
+    "version": "iclr-holdout-2027-01-01-v1"
+  },
+  "sources": {
+    "confirm.py": "111039a869839370236b03cc765dde4d747199f204fe809fa592164e6b4d5331",
+    "engine.py": "8977d1a2b7a0004b0fd7bcadf09ffc2be1e4bb130658f63f82df83b8b85e08de",
+    "iclr_fresh.py": "b336ded65127159291eefb955262ad3af5952c2b90c954d40b64591fb218733d",
+    "run_check.py": "16785ebfe8c6a54789070d6a691b83273391a03b79d17fb27c26c022ac303c03"
+  }
+}

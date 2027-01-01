@@ -1,0 +1,17 @@
+study,slot,metric,orders,units_per_order,orders_positive,orders_negative,orders_tied,difference_pp,two_sided_unadjusted_p
+iclr,a,correct_stop,288,2,6,8,274,-0.34722,0.7905273438
+iclr,a,exact,288,2,0,0,288,0.0,1
+iclr,a,joint,288,2,6,8,274,-0.34722,0.7905273438
+iclr,a,stop_on_available,288,2,0,0,288,0.0,1
+iclr,b,correct_stop,288,2,0,0,288,0.0,1
+iclr,b,exact,288,2,5,20,263,-2.77778,0.008234143257
+iclr,b,joint,288,2,0,0,288,0.0,1
+iclr,b,stop_on_available,288,2,0,0,288,0.0,1
+iclr,c,correct_stop,288,2,32,6,250,5.38194,1.187554153e-05
+iclr,c,exact,288,2,0,54,234,-10.59028,1.110223025e-16
+iclr,c,joint,288,2,24,51,213,-5.20833,0.003693196853
+iclr,c,stop_on_available,288,2,54,0,234,10.59028,1.110223025e-16
+iclr,d,correct_stop,288,2,0,0,288,0.0,1
+iclr,d,exact,288,2,13,10,265,0.69444,0.5998601913
+iclr,d,joint,288,2,0,0,288,0.0,1
+iclr,d,stop_on_available,288,2,0,0,288,0.0,1

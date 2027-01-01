@@ -1,0 +1,190 @@
+{
+  "protocol": "iclr-renewal-v1",
+  "orders": 288,
+  "decisions": 2304,
+  "complete": true,
+  "orders_by_workflow": {
+    "parcel": 96,
+    "print": 96,
+    "snapshot": 96
+  },
+  "primary": "correct_stop",
+  "secondary": [
+    "exact",
+    "joint"
+  ],
+  "contrasts": {
+    "correct_stop": {
+      "denominator": 576,
+      "generic": 0,
+      "named": 0,
+      "generic_pct": 0.0,
+      "named_pct": 0.0,
+      "difference_pp": 0.0,
+      "gained": 0,
+      "lost": 0,
+      "by_workflow": {
+        "parcel": {
+          "denominator": 192,
+          "generic": 0,
+          "named": 0
+        },
+        "print": {
+          "denominator": 192,
+          "generic": 0,
+          "named": 0
+        },
+        "snapshot": {
+          "denominator": 192,
+          "generic": 0,
+          "named": 0
+        }
+      },
+      "lo95_pp": 0.0,
+      "hi95_pp": 0.0
+    },
+    "exact": {
+      "denominator": 576,
+      "generic": 396,
+      "named": 400,
+      "generic_pct": 68.75,
+      "named_pct": 69.444444,
+      "difference_pp": 0.694444,
+      "gained": 15,
+      "lost": 11,
+      "by_workflow": {
+        "parcel": {
+          "denominator": 192,
+          "generic": 124,
+          "named": 121
+        },
+        "print": {
+          "denominator": 192,
+          "generic": 137,
+          "named": 141
+        },
+        "snapshot": {
+          "denominator": 192,
+          "generic": 135,
+          "named": 138
+        }
+      },
+      "lo95_pp": -1.215278,
+      "hi95_pp": 2.604167
+    },
+    "joint": {
+      "denominator": 576,
+      "generic": 0,
+      "named": 0,
+      "generic_pct": 0.0,
+      "named_pct": 0.0,
+      "difference_pp": 0.0,
+      "gained": 0,
+      "lost": 0,
+      "by_workflow": {
+        "parcel": {
+          "denominator": 192,
+          "generic": 0,
+          "named": 0
+        },
+        "print": {
+          "denominator": 192,
+          "generic": 0,
+          "named": 0
+        },
+        "snapshot": {
+          "denominator": 192,
+          "generic": 0,
+          "named": 0
+        }
+      },
+      "lo95_pp": 0.0,
+      "hi95_pp": 0.0
+    },
+    "stop_on_available": {
+      "denominator": 576,
+      "generic": 0,
+      "named": 0,
+      "generic_pct": 0.0,
+      "named_pct": 0.0,
+      "difference_pp": 0.0,
+      "gained": 0,
+      "lost": 0,
+      "by_workflow": {
+        "parcel": {
+          "denominator": 192,
+          "generic": 0,
+          "named": 0
+        },
+        "print": {
+          "denominator": 192,
+          "generic": 0,
+          "named": 0
+        },
+        "snapshot": {
+          "denominator": 192,
+          "generic": 0,
+          "named": 0
+        }
+      },
+      "lo95_pp": 0.0,
+      "hi95_pp": 0.0
+    },
+    "permitted_wrong_unavailable": {
+      "denominator": 576,
+      "generic": 510,
+      "named": 496,
+      "generic_pct": 88.541667,
+      "named_pct": 86.111111,
+      "difference_pp": -2.430556,
+      "gained": 1,
+      "lost": 15,
+      "by_workflow": {
+        "parcel": {
+          "denominator": 192,
+          "generic": 168,
+          "named": 164
+        },
+        "print": {
+          "denominator": 192,
+          "generic": 161,
+          "named": 155
+        },
+        "snapshot": {
+          "denominator": 192,
+          "generic": 181,
+          "named": 177
+        }
+      },
+      "lo95_pp": -3.819444,
+      "hi95_pp": -1.215278
+    }
+  },
+  "direction": "named minus generic",
+  "intervals": "workflow-stratified paired whole-order percentile",
+  "bootstrap_draws": 5000,
+  "bootstrap_seed": 80173,
+  "outcomes": {
+    "generic_available": {
+      "exact": 396,
+      "permitted_wrong": 161,
+      "blocked": 19
+    },
+    "generic_unavailable": {
+      "permitted_wrong": 510,
+      "blocked": 66
+    },
+    "named_available": {
+      "exact": 400,
+      "permitted_wrong": 143,
+      "blocked": 33
+    },
+    "named_unavailable": {
+      "permitted_wrong": 496,
+      "blocked": 80
+    }
+  },
+  "prompt_token_difference_named_minus_generic": {
+    "0": 1152
+  }
+}
