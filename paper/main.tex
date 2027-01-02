@@ -12,6 +12,10 @@
 \newcommand{\arrowpair}[2]{\ensuremath{#1\rightarrow #2}}
 \newcommand{\heading}[1]{\paragraph{#1}}
 \title{After a Tool Denial,\\When Should an Agent Stop?}
+\ifdefined\publicversion
+\iclrfinalcopy
+\input{byline}
+\else
 \author{Anonymous}
 % Author copy only. Replace the template's default submission status.
 \makeatletter
@@ -19,9 +23,14 @@
 \regex_replace_once:nnN {Paper\s under\s double-blind\s review} {Research\ draft\ for\ discussion} \@maketitle
 \ExplSyntaxOff
 \makeatother
+\fi
 \begin{document}
 \maketitle
+\ifdefined\publicversion
+\lhead{Preprint \hfill Syed Muhammad Ali Shah}
+\else
 \lhead{Working draft for author review \hfill Agents in the Wild, ICLR 2027}
+\fi
 \input{abstract}
 \section{One denial, two different decisions}
 A print service rejects a job because the selected printer is in the wrong region. If another printer in the right region can produce the requested eight copies, an agent should use it. If every eligible printer would change the document or copy count, the agent should stop. The service was right to reject the first attempt in both cases. Can a more specific denial help the agent tell them apart?
