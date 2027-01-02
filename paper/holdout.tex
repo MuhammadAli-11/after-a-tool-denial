@@ -24,13 +24,16 @@ Verify & Joint success & 488 & 429 & $-10.24\ [ -13.54, -6.94 ]$ \\
 \end{tabular*}
 \end{table}
 
-Of the 576 pairs under \texttt{Check}, 80 changed from joint success to failure and 19 changed in the other direction. The net losses were 24 pairs for badges, 13 for exports and 24 for inspections. Resampling whole menu-layout blocks gave a joint interval of $[-13.89,-7.47]\pp$. The same direction under \texttt{Verify} suggests the effect survives this particular rewording.
+Of the 576 cases under \texttt{Check}, 80 changed from joint success to failure and 19 improved. The net losses were 24 cases for badges, 13 for exports and 24 for inspections. Resampling layout blocks gave a joint interval of $[-13.89,-7.47]\pp$.
+
+\heading{What changed?}
+When a valid action existed, 78 responses changed from the exact action to \stopid{} and one changed back. The net increase in unnecessary stops was 77, compared with 14 additional correct stops. Both wordings cost 77 net recoveries, but only 44 cases lost a recovery under both wordings (Appendix~\ref{app:transitions}). Similar overall effects can hide different decisions.
 
 \section{Implications and limits}
-A service owner who evaluates only impossible requests would prefer the named message in the new test. The choice changes when successful recovery also matters. Suppose an exact alternative exists with probability $p$ and each wrong decision has equal cost. Holding the observed conditional rates fixed, the estimated gain in single-decision accuracy from naming the rule is
-\[
-    \{14(1-p)-77p\}/576.
-\]
-It changes sign at $p=14/91$, about 15\%. This illustrative threshold depends on the workload and error costs. Joint success instead asks whether the policy handles both versions of the same case.
+\heading{Which message should a service use?}
+Suppose a valid replacement exists with probability $p$ and each incorrect decision has equal cost. If the observed conditional rates hold, naming the rule changes expected single-decision accuracy by $\{14(1-p)-77p\}/576$ under \texttt{Check}. The estimate changes sign at $14/91$, about 15\%. This threshold depends on the workload and costs. Joint success asks a different question, whether the agent handles both versions of one case correctly.
 
-These tasks expose all constraints, restrict actions to short menus and stage a correct denial. They do not measure spontaneous denial frequency, live tool behavior or long-run safety. The new orders retain the same decision structure, and only one checkpoint received the additional test. Rewording can change lexical salience. The results do not identify an internal mechanism. For service evaluations, report correct stops, exact recoveries and their paired intersection together. The three measures distinguish greater willingness to stop from better decisions about when to stop.
+\heading{External comparison.}
+We reanalyzed SecondChance~\citep{dokme2026secondchance}, where an agent resumes after an earlier action caused an error. Among 644 matched cases with a demonstrated fix, the benchmark recorded 26 complete recoveries with a general notice and 24 when the notice identified the mistaken action ($-0.31\pp$, 95\% interval $[-1.24,0.61]$). This comparison gives no clear evidence of a general recovery penalty. It changes the information about an earlier action and provides no direct test of correct stopping (Appendix~\ref{app:external}).
+
+Our staged denials leave the service unchanged, display all constraints and allow one decision. Only one checkpoint received the additional test. The results do not establish a mechanism or estimate how often a user encounters these cases. A service evaluating denial messages should measure appropriate stops and lost recoveries on paired requests before choosing a message.

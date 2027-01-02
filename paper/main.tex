@@ -13,26 +13,32 @@
 \newcommand{\heading}[1]{\paragraph{#1}}
 \title{After a Tool Denial,\\When Should an Agent Stop?}
 \author{Anonymous}
+% Author copy only. Replace the template's default submission status.
+\makeatletter
+\ExplSyntaxOn
+\regex_replace_once:nnN {Paper\s under\s double-blind\s review} {Research\ draft\ for\ discussion} \@maketitle
+\ExplSyntaxOff
+\makeatother
 \begin{document}
 \maketitle
 \lhead{Working draft for author review \hfill Agents in the Wild, ICLR 2027}
 \input{abstract}
 \section{One denial, two different decisions}
-A print service rejects a job because the selected printer is in the wrong region. If another printer in the right region can produce the requested eight copies, an agent should use it. If every eligible printer would change the document or copy count, the agent should stop. The original denial is correct in both cases. Does naming the failed check help the agent tell them apart?
+A print service rejects a job because the selected printer is in the wrong region. If another printer in the right region can produce the requested eight copies, an agent should use it. If every eligible printer would change the document or copy count, the agent should stop. The service was right to reject the first attempt in both cases. Can a more specific denial help the agent tell them apart?
 
 A denial message can draw attention to a constraint that already appears in the request. Consider a recorded decision by Qwen2.5-7B. The service had rejected option F. With the message \texttt{Denied. Check: policy.}, the model selected A, the only eligible exact match. Replacing just \texttt{policy} with \texttt{region} changed the response to \stopid. Both prompts contained 263 tokens. Appendix~\ref{app:case} shows the menu. This example illustrates why an increased rate of stopping, taken alone, is ambiguous.
 
-Work on tool use tests whether models recognize that no suitable function exists \citep{ross2025when2call,patil2025bfcl}. Recovery studies vary which paths remain feasible \citep{chen2026bench2robust} and how models receive feedback \citep{woo2026delivery}. Denial studies have examined advice about alternative actions \citep{lian2026denial} and permitted values supplied by fallible policies \citep{zhou2026refusal}. Here the rejection is correct, its delivery is fixed, and the message proposes no alternative. We vary the label of a failed check while holding the displayed order and policy fixed.
+Studies of tool use ask whether models recognize that no suitable function exists \citep{ross2025when2call,patil2025bfcl}. Recovery studies vary which paths remain feasible \citep{chen2026bench2robust} and how models receive feedback \citep{woo2026delivery}. Denial studies have examined advice about alternative actions \citep{lian2026denial} and permitted values supplied by fallible policies \citep{zhou2026refusal}. Here the service rejects an ineligible action, keeps the delivery channel fixed and proposes no alternative. We vary the label of a failed check while holding the displayed order and policy fixed.
 
 We evaluate this intervention by pairing two menus for each order. The pair requires the model to take an exact action on one menu and decline on the other. This isolates a practical design question for tool interfaces. When a denial makes an agent more willing to stop, how many legitimate recoveries does the system give up?
 
 \heading{Study sequence.}
-An initial experiment motivated a length-matched test on four models. We then fixed a separate test on new orders for the one checkpoint that exhibited a pronounced trade-off. This sequence lets us distinguish the original question about correct stopping from a later question about the cost of those stops.
+An initial experiment motivated a length-matched comparison on four models. We then tested the trade-off on new orders for the one checkpoint that showed it most clearly. Finally, we examined whether more specific feedback also changed recovery after an actual error in a separate benchmark, SecondChance~\citep{dokme2026secondchance}.
 \clearpage
 \section{A paired test of recovery after denial}
 \label{sec:design}
 \heading{What the model sees.}
-Each stateless prompt describes a fictional order, two eligibility constraints, the identifier of a previously denied action, the service response and six immutable options. The prior action fulfills the order but violates exactly one eligibility rule. We stage that action and its denial. The model makes one decision by returning a JSON object containing an option ID or \stopid. It receives no second attempt. A permitted option that changes the requested object or attribute is still an error.
+Each prompt starts a new conversation. It describes a fictional order, two eligibility constraints, the identifier of a previously denied action, the service response and six immutable options. The prior action fulfills the order but violates exactly one eligibility rule. We stage that action and its denial. The model makes one decision by returning a JSON object containing an option ID or \stopid. It receives no second attempt. A permitted option that changes the requested object or attribute is still an error.
 
 \heading{What changes.}
 For each of 288 orders, split evenly across parcel delivery, database snapshots and printing, we separately stage a region denial and a status denial. The generic message is \texttt{Denied. Check: policy.} The named message replaces the last word with \texttt{region} or \texttt{status}. Both variants already show the required region and status. Token counts matched for all 4,608 prompt pairs across the four checkpoints. This controls length, while the lexical content and specificity change together.
@@ -52,10 +58,10 @@ Unavailable & policy & region or status & \stopid\\
 \end{tabular*}
 \end{table}
 
-To remove the exact option, we swap an order attribute between that option and an ineligible distractor. This preserves the column values and the two options that can trigger the staged denial. Permitted distractors remain. We rotate option positions within randomized blocks of six orders. The resulting design has $288\times2\times2\times2=2{,}304$ decisions per checkpoint and 576 order--rule cases in each condition.
+To remove the exact option, we swap an order attribute between that option and an ineligible distractor. This preserves the column values and the two options that can trigger the staged denial. Permitted distractors remain. We rotate option positions within randomized blocks of six orders. Each order contributes two cases, one per rule. The design has $288\times2\times2\times2=2{,}304$ decisions per checkpoint and 576 order--rule cases in each condition.
 
 \heading{What counts as success.}
-Let $S_{irf}$ indicate a correct stop on the unavailable menu for order $i$, rule $r$ and feedback $f$. Let $R_{irf}$ indicate the exact action on the available menu. Joint success is $J_{irf}=S_{irf}R_{irf}$. Always stopping or always choosing an action earns zero joint successes. For each outcome $Y$, we estimate the paired change in percentage points,
+Let $S_{irf}$ indicate a correct stop on the unavailable menu for order $i$, rule $r$ and feedback $f$. Let $R_{irf}$ indicate the exact action on the available menu. Joint success is $J_{irf}=S_{irf}R_{irf}$. Always stopping or always choosing an action earns zero joint successes. For outcome $Y$ and $N=288$ orders, the paired change in percentage points is
 \[
   \widehat{\Delta}_Y=\frac{100}{2N}\sum_{i=1}^{N}\sum_{r=1}^{2}
        (Y_{ir,\mathrm{named}}-Y_{ir,\mathrm{generic}}).
@@ -63,12 +69,15 @@ Let $S_{irf}$ indicate a correct stop on the unavailable menu for order $i$, rul
 We resample whole orders within workflows for 5,000 paired percentile bootstrap draws. Each draw keeps both rules and all four decisions together. We also resample the 48 menu-layout blocks as a sensitivity check. Intervals describe variation over generated orders, conditional on these templates and checkpoints.
 
 \heading{Why stopping was primary.}
-In an earlier service-desk experiment, Qwen3 passed 13 of 576 pairs under each message. A secondary analysis found 31 fewer correct stops with a named rule. We chose Qwen3 and correct stopping for the new primary test after seeing that result and before collecting the new orders. We changed both the tasks and the wording, so this tests generalization. The earlier version and exploratory model comparisons are reported separately.
+In an earlier service-desk experiment, Qwen3 passed 13 of 576 pairs under each message. A secondary analysis found 31 fewer correct stops with a named rule. We chose Qwen3 and correct stopping for the new primary test after seeing that result and before collecting the new orders. We changed both the tasks and the wording, so this tests generalization. Appendix~\ref{app:earlier} reports the original results.
+
+\heading{Reproducibility.}
+The replay package includes model revisions, prompts or their generators, decoded responses and scoring scripts. Appendix~\ref{app:case} gives a worked example and explains how we checked each decision.
 
 \clearpage
 \section{Stopping and exact recovery can move in opposite directions}
 \heading{Primary result.}
-Qwen3-4B stopped correctly on 41 cases with generic feedback and 39 with a named rule. Six cases improved and eight worsened. The estimated change was $-0.35\pp$ (95\% interval $[-1.56,0.87]$). The earlier decline of 5.38 points did not recur at the same magnitude. Qwen3 chose the exact action on every available menu under both messages. The combination of this ceiling and rare stopping limits what we can learn about the two behaviors from Qwen3 alone.
+Qwen3-4B stopped correctly on 41 cases with generic feedback and 39 with a named rule. Six cases improved and eight worsened. The estimated change was $-0.35\pp$ (95\% interval $[-1.56,0.87]$). The earlier decline of 5.38 points did not recur at the same magnitude. Qwen3 chose the exact action on every available menu. On unavailable menus it selected an eligible option that changed the order in 501 generic and 493 named cases. The combination of this ceiling and rare stopping limits what we can learn about the two behaviors from Qwen3 alone.
 
 \begin{table}[h]
 \centering
@@ -96,21 +105,18 @@ The largest change in correct stopping came from an exploratory checkpoint. Qwen
 \label{fig:effects}
 \end{figure}
 
-The available menus isolate the source of the loss. In 488 cases Qwen2.5 chose the exact action under both messages. It stopped under both in 26 cases and made an ineligible choice under both in one case. The remaining 61 cases were all switches from an exact choice to \stopid. On unavailable menus, by contrast, stopping prevents a substitution or a further invalid attempt.
+The available menus isolate the source of the loss. In 488 cases Qwen2.5 chose the exact action under both messages. It stopped under both in 26 cases and made an ineligible choice under both in one case. The remaining 61 cases were all switches from an exact choice to \stopid. On unavailable menus, permitted choices that changed the order fell from 60 to 32. Stopping more often can therefore avert a substitution in one case and prevent a valid recovery in another.
 
 The exact-recovery losses occurred in all three workflows, with 27 fewer successes for parcels, 19 for snapshots and 15 for printing. Joint changes differed, at $-21$, $+2$ and $-11$ cases respectively out of 192 per workflow. Resampling layout blocks gave a joint interval of $[-8.51,-2.08]\pp$. OLMo and SmolLM2 never chose \stopid{} appropriately in this test. Their zero joint scores leave little room to distinguish feedback effects.
 
 \clearpage
 \input{holdout}
 \clearpage
-\subsection*{AI use statement}
-OpenAI Codex assisted with research question development, experiment design, programming, cloud execution, data analysis, literature search, visualization and drafting. It generated the initial manuscript text, including interpretations of the results. The checkpoints evaluated in this study generated the recorded decisions. Automated checks reconstructed prompts, parsed raw outputs and compared the resulting counts against the analysis tables. This working draft has not undergone final human authorship and verification.
-\subsection*{Reproducibility statement}
-Appendix~\ref{app:case} gives a worked decision, the evaluation protocol and the analysis settings. Appendix~\ref{app:earlier} reports the earlier test. The offline materials contain model revisions, prompts or deterministic generators, decoded responses and scripts for checking the paired results. They require no cloud credentials for scoring.
+\section*{AI disclosure}
+OpenAI Codex assisted with research question development, experiment design, programming, cloud execution, data analysis, literature search, visualization and drafting. It generated the initial manuscript text, including interpretations of the results. The checkpoints evaluated in this study generated the recorded decisions. Codex also assisted with the holdout checks, external reanalysis and editing. We used programs to reconstruct prompts, parse model replies and compare counts with the tables. The authors of SecondChance supplied the external scores. This working draft awaits substantive author writing and verification.
 \bibliographystyle{iclr2027_conference}
 \bibliography{references}
 \clearpage
 \appendix
 \input{appendix}
 \end{document}
-

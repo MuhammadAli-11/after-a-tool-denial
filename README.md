@@ -1,21 +1,28 @@
 # After a Tool Denial, When Should an Agent Stop?
 
-Working draft for the ICLR 2027 Agents in the Wild workshop. The paper asks whether naming the rule behind a denied action helps a model choose an exact replacement when one exists and stop when none exists.
+[**Read the preprint (PDF)**](paper/after-a-tool-denial.pdf) · [LaTeX source](paper/main.tex) · [Example decision](replay/checks/print_example.json)
 
-The [draft PDF](paper/after-a-tool-denial.pdf) and [LaTeX source](paper/main.tex) are for author review. The manuscript needs substantive human writing, verification and an updated AI disclosure before submission. See the [workshop requirements](https://agentwild-workshop.github.io/iclr2027/) and [build instructions](paper/README.md).
+When a tool denies an action, an agent may still have a valid way to complete the request. Does naming the failed rule help the agent decide when to stop?
 
-## Replay the study
+We tested two versions of each simulated order. One offered an exact replacement. The other required the model to stop. Naming the failed rule had no clear effect on correct stopping for the primary model, Qwen3-4B.
 
-From the repository root, use Python 3.11 or later with assertions enabled. The checks use the standard library and run offline on CPU.
+A follow-up on **288 new orders** tested a trade-off seen with Qwen2.5-7B. Across 576 order–rule pairs, naming the rule produced 14 more correct stops and 77 fewer exact recoveries on balance. The model handled both versions correctly in 409 cases, down from 470. The [holdout protocol](replay/holdout/protocol.json) and [results](replay/holdout/holdout.json) document this comparison.
 
-```sh
+A separate [SecondChance analysis](replay/analysis/README.md) found no clear difference in recovery after an action had already caused an error. That benchmark measures a different decision.
+
+## Reproduce the analysis
+
+Use Python 3.11 or later. The replay checks 59,520 recorded decisions, including 384 development calls. The 9,216 matched decisions are a subset of that total. The additional holdout contributes 4,608 decisions, bringing the total to **64,128**. No GPU or credentials are needed.
+
+~~~sh
 cd replay
 python -B -m unittest discover -s earlier -p test_iclr_fresh.py
-python -B earlier/replay.py
+python -B earlier/replay.py --out ../regenerated
 python -B checks/evidence.py earlier
 python -B holdout/recount.py
-```
+python -B analysis/holdout_check.py
+python -B analysis/secondchance.py
+python -B analysis/check_tables.py ../paper
+~~~
 
-The replay checks 59,520 recorded decisions, including 384 development calls. The evidence script checks a subset of 9,216 matched decisions. The holdout adds 4,608 decisions on new orders, for **64,128 decisions in total**. For a repeat run, give `earlier/replay.py` a new output directory with `--out`.
-
-See the [replay guide](replay/README.md), [example decision](replay/checks/print_example.json), [holdout protocol](replay/holdout/protocol.json) and [holdout results](replay/holdout/holdout.json). The tasks simulate denials in synthetic workflows. Replay verifies the scoring of saved model outputs. It cannot establish the frequency of denials in deployed systems.
+Use a new output directory for each full replay. The [replay guide](replay/README.md) explains the data and checks. See the [build instructions](paper/README.md) for the paper and figures. The preprint includes the AI disclosure. Its results describe controlled tasks and cannot establish how frequently denials occur in deployed systems.

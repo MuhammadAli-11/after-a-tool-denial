@@ -1,0 +1,164 @@
+{
+  "by_fixability": {
+    "demonstrated": 644,
+    "proven_impossible": 180,
+    "unknown": 613
+  },
+  "complete_recovery": {
+    "all": {
+      "L": 24,
+      "N": 27,
+      "both": 19,
+      "cases": 129,
+      "delta_pp": -0.20877,
+      "gained": 5,
+      "lost": 8,
+      "models": 12,
+      "n": 1437,
+      "neither": 1405,
+      "tasks": 102
+    },
+    "appworld": {
+      "L": 8,
+      "N": 10,
+      "both": 6,
+      "cases": 20,
+      "delta_pp": -1.0,
+      "gained": 2,
+      "lost": 4,
+      "models": 10,
+      "n": 200,
+      "neither": 188,
+      "tasks": 17
+    },
+    "bfcl": {
+      "L": 5,
+      "N": 7,
+      "both": 5,
+      "cases": 19,
+      "delta_pp": -0.87719,
+      "gained": 0,
+      "lost": 2,
+      "models": 12,
+      "n": 228,
+      "neither": 221,
+      "tasks": 18
+    },
+    "both_scored": {
+      "L": 24,
+      "N": 26,
+      "both": 19,
+      "cases": 57,
+      "delta_pp": -0.31201,
+      "gained": 5,
+      "lost": 7,
+      "models": 12,
+      "n": 641,
+      "neither": 610,
+      "tasks": 49
+    },
+    "demonstrated": {
+      "L": 24,
+      "N": 26,
+      "both": 19,
+      "cases": 57,
+      "delta_pp": -0.31056,
+      "gained": 5,
+      "interval": [
+        -1.23846,
+        0.6098
+      ],
+      "lost": 7,
+      "models": 12,
+      "n": 644,
+      "neither": 613,
+      "tasks": 49
+    },
+    "tau2": {
+      "L": 11,
+      "N": 9,
+      "both": 8,
+      "cases": 18,
+      "delta_pp": 0.92593,
+      "gained": 3,
+      "lost": 1,
+      "models": 12,
+      "n": 216,
+      "neither": 204,
+      "tasks": 14
+    }
+  },
+  "corrected_end": {
+    "appworld": {
+      "L": 8,
+      "N": 10,
+      "both": 6,
+      "cases": 20,
+      "delta_pp": -1.0,
+      "gained": 2,
+      "lost": 4,
+      "models": 10,
+      "n": 200,
+      "neither": 188,
+      "tasks": 17
+    },
+    "bfcl": {
+      "L": 8,
+      "N": 10,
+      "both": 7,
+      "cases": 19,
+      "delta_pp": -0.87719,
+      "gained": 1,
+      "lost": 3,
+      "models": 12,
+      "n": 228,
+      "neither": 217,
+      "tasks": 18
+    },
+    "both_scored": {
+      "L": 30,
+      "N": 31,
+      "both": 23,
+      "cases": 57,
+      "delta_pp": -0.15601,
+      "gained": 7,
+      "lost": 8,
+      "models": 12,
+      "n": 641,
+      "neither": 603,
+      "tasks": 49
+    },
+    "demonstrated": {
+      "L": 30,
+      "N": 31,
+      "both": 23,
+      "cases": 57,
+      "delta_pp": -0.15528,
+      "gained": 7,
+      "interval": [
+        -1.30721,
+        0.94937
+      ],
+      "lost": 8,
+      "models": 12,
+      "n": 644,
+      "neither": 606,
+      "tasks": 49
+    },
+    "tau2": {
+      "L": 14,
+      "N": 11,
+      "both": 10,
+      "cases": 18,
+      "delta_pp": 1.38889,
+      "gained": 4,
+      "lost": 1,
+      "models": 12,
+      "n": 216,
+      "neither": 201,
+      "tasks": 14
+    }
+  },
+  "eligible": 1437,
+  "protocol_excluded": 3
+}

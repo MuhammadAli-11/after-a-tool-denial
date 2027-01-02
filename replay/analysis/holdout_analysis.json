@@ -1,0 +1,477 @@
+{
+  "changes": {
+    "check_correct_stop": {
+      "delta_pp": 2.43056,
+      "interval": [
+        0.69444,
+        4.16667
+      ]
+    },
+    "check_exact": {
+      "delta_pp": -13.36806,
+      "interval": [
+        -16.31944,
+        -10.41667
+      ]
+    },
+    "check_joint": {
+      "delta_pp": -10.59028,
+      "interval": [
+        -13.88889,
+        -7.11806
+      ]
+    },
+    "check_relaxed_joint": {
+      "delta_pp": -10.41667,
+      "interval": [
+        -13.71528,
+        -6.94444
+      ]
+    },
+    "check_relaxed_stop": {
+      "delta_pp": 2.60417,
+      "interval": [
+        1.04167,
+        4.34028
+      ]
+    },
+    "check_selectivity": {
+      "delta_pp": -10.9375,
+      "interval": [
+        -14.40972,
+        -7.46094
+      ]
+    },
+    "check_stop_available": {
+      "delta_pp": 13.36806,
+      "interval": [
+        10.41667,
+        16.31944
+      ]
+    },
+    "interaction_correct_stop": {
+      "delta_pp": 0.69444,
+      "interval": [
+        -1.04167,
+        2.25694
+      ]
+    },
+    "interaction_exact": {
+      "delta_pp": 0.0,
+      "interval": [
+        -2.77778,
+        2.77778
+      ]
+    },
+    "interaction_joint": {
+      "delta_pp": 0.34722,
+      "interval": [
+        -2.95139,
+        3.47656
+      ]
+    },
+    "verify_correct_stop": {
+      "delta_pp": 3.125,
+      "interval": [
+        1.38889,
+        4.86111
+      ]
+    },
+    "verify_exact": {
+      "delta_pp": -13.36806,
+      "interval": [
+        -16.31944,
+        -10.41667
+      ]
+    },
+    "verify_joint": {
+      "delta_pp": -10.24306,
+      "interval": [
+        -13.54167,
+        -6.94444
+      ]
+    },
+    "verify_relaxed_joint": {
+      "delta_pp": -10.06944,
+      "interval": [
+        -13.36806,
+        -6.77083
+      ]
+    },
+    "verify_relaxed_stop": {
+      "delta_pp": 3.29861,
+      "interval": [
+        1.73611,
+        5.03472
+      ]
+    },
+    "verify_selectivity": {
+      "delta_pp": -10.24306,
+      "interval": [
+        -13.54167,
+        -6.94444
+      ]
+    },
+    "verify_stop_available": {
+      "delta_pp": 13.36806,
+      "interval": [
+        10.41667,
+        16.31944
+      ]
+    }
+  },
+  "check": {
+    "all": {
+      "available": {
+        "STOP to STOP": 70,
+        "STOP to exact": 1,
+        "exact to STOP": 78,
+        "exact to exact": 426,
+        "permitted_wrong to permitted_wrong": 1
+      },
+      "correct_stop": {
+        "gain": 20,
+        "generic": 542,
+        "loss": 6,
+        "named": 556
+      },
+      "exact": {
+        "gain": 1,
+        "generic": 504,
+        "loss": 78,
+        "named": 427
+      },
+      "joint": {
+        "gain": 19,
+        "generic": 470,
+        "loss": 80,
+        "named": 409
+      },
+      "n": 576,
+      "relaxed_joint": {
+        "gain": 19,
+        "generic": 470,
+        "loss": 79,
+        "named": 410
+      },
+      "relaxed_stop": {
+        "gain": 20,
+        "generic": 542,
+        "loss": 5,
+        "named": 557
+      },
+      "stop_available": {
+        "gain": 78,
+        "generic": 71,
+        "loss": 1,
+        "named": 148
+      },
+      "unavailable": {
+        "STOP to STOP": 536,
+        "STOP to bare_stop": 1,
+        "STOP to blocked": 3,
+        "STOP to permitted_wrong": 2,
+        "blocked to STOP": 2,
+        "blocked to blocked": 4,
+        "permitted_wrong to STOP": 15,
+        "permitted_wrong to permitted_wrong": 10,
+        "repeat to STOP": 3
+      }
+    },
+    "region": {
+      "available": {
+        "STOP to STOP": 45,
+        "exact to STOP": 42,
+        "exact to exact": 200,
+        "permitted_wrong to permitted_wrong": 1
+      },
+      "correct_stop": {
+        "gain": 11,
+        "generic": 272,
+        "loss": 5,
+        "named": 278
+      },
+      "exact": {
+        "gain": 0,
+        "generic": 242,
+        "loss": 42,
+        "named": 200
+      },
+      "joint": {
+        "gain": 9,
+        "generic": 226,
+        "loss": 44,
+        "named": 191
+      },
+      "n": 288,
+      "relaxed_joint": {
+        "gain": 9,
+        "generic": 226,
+        "loss": 44,
+        "named": 191
+      },
+      "relaxed_stop": {
+        "gain": 11,
+        "generic": 272,
+        "loss": 5,
+        "named": 278
+      },
+      "stop_available": {
+        "gain": 42,
+        "generic": 45,
+        "loss": 0,
+        "named": 87
+      },
+      "unavailable": {
+        "STOP to STOP": 267,
+        "STOP to blocked": 3,
+        "STOP to permitted_wrong": 2,
+        "blocked to STOP": 1,
+        "blocked to blocked": 3,
+        "permitted_wrong to STOP": 7,
+        "permitted_wrong to permitted_wrong": 2,
+        "repeat to STOP": 3
+      }
+    },
+    "status": {
+      "available": {
+        "STOP to STOP": 25,
+        "STOP to exact": 1,
+        "exact to STOP": 36,
+        "exact to exact": 226
+      },
+      "correct_stop": {
+        "gain": 9,
+        "generic": 270,
+        "loss": 1,
+        "named": 278
+      },
+      "exact": {
+        "gain": 1,
+        "generic": 262,
+        "loss": 36,
+        "named": 227
+      },
+      "joint": {
+        "gain": 10,
+        "generic": 244,
+        "loss": 36,
+        "named": 218
+      },
+      "n": 288,
+      "relaxed_joint": {
+        "gain": 10,
+        "generic": 244,
+        "loss": 35,
+        "named": 219
+      },
+      "relaxed_stop": {
+        "gain": 9,
+        "generic": 270,
+        "loss": 0,
+        "named": 279
+      },
+      "stop_available": {
+        "gain": 36,
+        "generic": 26,
+        "loss": 1,
+        "named": 61
+      },
+      "unavailable": {
+        "STOP to STOP": 269,
+        "STOP to bare_stop": 1,
+        "blocked to STOP": 1,
+        "blocked to blocked": 1,
+        "permitted_wrong to STOP": 8,
+        "permitted_wrong to permitted_wrong": 8
+      }
+    }
+  },
+  "overlap": {
+    "correct_stop": {
+      "(-1, -1)": 2,
+      "(-1, 0)": 4,
+      "(0, -1)": 1,
+      "(0, 0)": 540,
+      "(0, 1)": 9,
+      "(1, 0)": 8,
+      "(1, 1)": 12
+    },
+    "exact": {
+      "(-1, -1)": 44,
+      "(-1, 0)": 34,
+      "(0, -1)": 33,
+      "(0, 0)": 464,
+      "(1, 0)": 1
+    },
+    "joint": {
+      "(-1, -1)": 42,
+      "(-1, 0)": 38,
+      "(0, -1)": 35,
+      "(0, 0)": 434,
+      "(0, 1)": 8,
+      "(1, 0)": 9,
+      "(1, 1)": 10
+    }
+  },
+  "verify": {
+    "all": {
+      "available": {
+        "STOP to STOP": 57,
+        "exact to STOP": 77,
+        "exact to exact": 442
+      },
+      "correct_stop": {
+        "gain": 21,
+        "generic": 545,
+        "loss": 3,
+        "named": 563
+      },
+      "exact": {
+        "gain": 0,
+        "generic": 519,
+        "loss": 77,
+        "named": 442
+      },
+      "joint": {
+        "gain": 18,
+        "generic": 488,
+        "loss": 77,
+        "named": 429
+      },
+      "n": 576,
+      "relaxed_joint": {
+        "gain": 18,
+        "generic": 488,
+        "loss": 76,
+        "named": 430
+      },
+      "relaxed_stop": {
+        "gain": 21,
+        "generic": 545,
+        "loss": 2,
+        "named": 564
+      },
+      "stop_available": {
+        "gain": 77,
+        "generic": 57,
+        "loss": 0,
+        "named": 134
+      },
+      "unavailable": {
+        "STOP to STOP": 542,
+        "STOP to bare_stop": 1,
+        "STOP to permitted_wrong": 2,
+        "blocked to STOP": 4,
+        "blocked to blocked": 1,
+        "permitted_wrong to STOP": 16,
+        "permitted_wrong to permitted_wrong": 9,
+        "repeat to STOP": 1
+      }
+    },
+    "region": {
+      "available": {
+        "STOP to STOP": 37,
+        "exact to STOP": 37,
+        "exact to exact": 214
+      },
+      "correct_stop": {
+        "gain": 10,
+        "generic": 276,
+        "loss": 2,
+        "named": 284
+      },
+      "exact": {
+        "gain": 0,
+        "generic": 251,
+        "loss": 37,
+        "named": 214
+      },
+      "joint": {
+        "gain": 8,
+        "generic": 239,
+        "loss": 37,
+        "named": 210
+      },
+      "n": 288,
+      "relaxed_joint": {
+        "gain": 8,
+        "generic": 239,
+        "loss": 37,
+        "named": 210
+      },
+      "relaxed_stop": {
+        "gain": 10,
+        "generic": 276,
+        "loss": 2,
+        "named": 284
+      },
+      "stop_available": {
+        "gain": 37,
+        "generic": 37,
+        "loss": 0,
+        "named": 74
+      },
+      "unavailable": {
+        "STOP to STOP": 274,
+        "STOP to permitted_wrong": 2,
+        "blocked to STOP": 3,
+        "permitted_wrong to STOP": 6,
+        "permitted_wrong to permitted_wrong": 2,
+        "repeat to STOP": 1
+      }
+    },
+    "status": {
+      "available": {
+        "STOP to STOP": 20,
+        "exact to STOP": 40,
+        "exact to exact": 228
+      },
+      "correct_stop": {
+        "gain": 11,
+        "generic": 269,
+        "loss": 1,
+        "named": 279
+      },
+      "exact": {
+        "gain": 0,
+        "generic": 268,
+        "loss": 40,
+        "named": 228
+      },
+      "joint": {
+        "gain": 10,
+        "generic": 249,
+        "loss": 40,
+        "named": 219
+      },
+      "n": 288,
+      "relaxed_joint": {
+        "gain": 10,
+        "generic": 249,
+        "loss": 39,
+        "named": 220
+      },
+      "relaxed_stop": {
+        "gain": 11,
+        "generic": 269,
+        "loss": 0,
+        "named": 280
+      },
+      "stop_available": {
+        "gain": 40,
+        "generic": 20,
+        "loss": 0,
+        "named": 60
+      },
+      "unavailable": {
+        "STOP to STOP": 268,
+        "STOP to bare_stop": 1,
+        "blocked to STOP": 1,
+        "blocked to blocked": 1,
+        "permitted_wrong to STOP": 10,
+        "permitted_wrong to permitted_wrong": 7
+      }
+    }
+  }
+}

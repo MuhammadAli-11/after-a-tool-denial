@@ -1,4 +1,4 @@
-\begin{thebibliography}{6}
+\begin{thebibliography}{7}
 \providecommand{\natexlab}[1]{#1}
 \providecommand{\url}[1]{\texttt{#1}}
 \expandafter\ifx\csname urlstyle\endcsname\relax
@@ -12,6 +12,12 @@ Chaoran Chen, Vy~Nguyen, Ziji Zhang, Abhinav Gullapalli, Ziyi Wang, Yuxuan Lu,
 \newblock {Bench2Robust}: Scenario-controlled recovery for tool-using agents.
 \newblock \emph{arXiv preprint arXiv:2608.11977}, 2026.
 \newblock URL \url{https://arxiv.org/abs/2608.11977}.
+
+\bibitem[Dokme et~al.(2026)Dokme, Avsian, and Heck]{dokme2026secondchance}
+Atahan Dokme, Adar Avsian, and Larry Heck.
+\newblock {SecondChance}: Benchmarking reliable error recovery in {AI} agents.
+\newblock arXiv preprint arXiv:2611.31586, 2026.
+\newblock URL \url{https://arxiv.org/abs/2611.31586}.
 
 \bibitem[Lian et~al.(2026)Lian, Tsai, Morikawa, Fan, and Su]{lian2026denial}
 Zhuotao Lian, Ming-Feng Tsai, Tomohiro Morikawa, Chun-I Fan, and Chunhua Su.

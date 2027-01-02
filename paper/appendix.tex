@@ -38,6 +38,7 @@ In the original service-desk study, each of 144 generated orders supplied four s
 \begin{table}[h]
 \centering
 \caption{Original service-desk results. Counts show generic $\rightarrow$ named. Greedy decoding has 576 cases per arm. Sampling combines three draws for 1,728 cases per arm. The draws share the same underlying orders.}
+\label{tab:original}
 \small
 \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrr@{}}
 \toprule
@@ -74,3 +75,75 @@ Print & \arrowpair{168}{171} & \arrowpair{187}{172} & \arrowpair{163}{152}\\
 \bottomrule
 \end{tabular*}
 \end{table}
+\clearpage
+\section{Which decisions change under a second wording?}
+\label{app:transitions}
+We compared the same 576 Qwen2.5 order--rule cases under both phrasings. Each case has an available and an unavailable menu. Each menu receives generic and named feedback. These checks use the same responses as Table~\ref{tab:holdout} and are exploratory.
+
+\begin{table}[h]
+\centering
+\caption{Qwen2.5 on the new orders. Each row covers 288 cases. Counts show generic $\rightarrow$ named. The two wordings share orders and layouts.}
+\label{tab:rules}
+\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrr@{}}
+\toprule
+Wording & Denied rule & Correct stop & Exact recovery & Joint success\\
+\midrule
+Check & Region & \arrowpair{272}{278} & \arrowpair{242}{200} & \arrowpair{226}{191}\\
+Check & Status & \arrowpair{270}{278} & \arrowpair{262}{227} & \arrowpair{244}{218}\\
+Verify & Region & \arrowpair{276}{284} & \arrowpair{251}{214} & \arrowpair{239}{210}\\
+Verify & Status & \arrowpair{269}{279} & \arrowpair{268}{228} & \arrowpair{249}{219}\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\heading{Stopping when a replacement exists.}
+Under \texttt{Check}, 426 cases kept the exact action, 70 kept \stopid{} and one kept a permitted but incorrect action. Another 78 switched from exact recovery to \stopid{} and one made the opposite switch. Under \texttt{Verify}, 442 kept the exact action, 57 kept \stopid{} and 77 switched from exact recovery to \stopid. No case made the opposite switch under that wording.
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=\linewidth]{overlap.pdf}
+\caption{Cases that lost an exact recovery or lost joint success when the service named the failed rule. Each bar counts distinct order--rule cases affected under at least one wording. The middle segment counts the cases affected under both.}
+\label{fig:overlap}
+\end{figure}
+
+\heading{Wording sensitivity.}
+The difference between the two estimated effects on joint success, \texttt{Verify} minus \texttt{Check}, was $+0.35\pp$ $[-2.95,3.48]$. The difference for exact recovery was $0.00\pp$ $[-2.78,2.78]$. We resampled whole orders within workflows, keeping the two wordings together. These intervals allow differences in either direction. Figure~\ref{fig:overlap} shows why an aggregate comparison is incomplete. Of 111 cases losing an exact recovery under at least one wording, only 44 lost it under both.
+
+\heading{Response format.}
+The two malformed responses were plain \stopid{} without the required JSON. Both came from the same unavailable badge case. Counting these replies as stops changes named joint successes from 409 to 410 under \texttt{Check} and from 429 to 430 under \texttt{Verify}. The changes remain negative, at $-10.42$ and $-10.07$ points. The primary analysis keeps the original parser.
+
+\clearpage
+\section{External comparison with SecondChance}
+\label{app:external}
+SecondChance~\citep{dokme2026secondchance} records what agents do after an earlier action has already produced an error. A general notice (N) tells the agent that a mistake occurred. A localized notice (L) also identifies the action responsible. We selected these two conditions because neither supplies a repair plan. Our question was whether adding that detail was associated with fewer recoveries when a correction was demonstrably possible.
+
+\heading{Selection.}
+We used the main study only. We matched the two notices by environment, task, error checkpoint, continuation model and repetition. The 5,760 recorded continuations span four conditions. The two selected conditions yielded 1,440 pairs. The benchmark excluded three pairs by protocol. Of the 1,437 remaining pairs, 644 had a demonstrated correction, 180 had a proof of impossibility and 613 had unknown fixability. We analyzed the 644 demonstrated cases across 57 checkpoints, 49 tasks and 12 models. A demonstrated correction establishes that the error can be repaired. Other requirements for complete recovery can still fail.
+
+\begin{table}[h]
+\centering
+\caption{SecondChance cases with a demonstrated correction. Complete recoveries are shown by message. Gains and losses count pairs that changed outcome under L. The final column counts corrections still in effect at termination, a less restrictive outcome.}
+\label{tab:second}
+\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrr@{}}
+\toprule
+Environment & Pairs & N & L & Gained & Lost & Corrected (N $\rightarrow$ L)\\
+\midrule
+AppWorld & 200 & 10 & 8 & 2 & 4 & \arrowpair{10}{8}\\
+BFCL & 228 & 7 & 5 & 0 & 2 & \arrowpair{10}{8}\\
+$\tau^2$-Bench & 216 & 9 & 11 & 3 & 1 & \arrowpair{11}{14}\\
+\midrule
+All & 644 & 26 & 24 & 5 & 7 & \arrowpair{31}{30}\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\heading{What the benchmark scores.}
+We used the authors' published outcomes. Complete recovery requires correction and task success, with additional requirements in user-facing settings, including communication and policy compliance. Nineteen pairs met this standard with both notices, five with L only and seven with N only. The other 613 pairs failed under both. Correction at termination changed by $-0.16\pp$ $[-1.31,0.95]$. The direction of the complete-recovery difference varied by environment.
+
+\heading{Uncertainty and missing outcomes.}
+We sampled original task IDs with replacement within each environment, retaining all checkpoint and model pairs for each sampled task. We recomputed the pooled difference in each of 5,000 draws using seed 51071 and report percentile intervals. The benchmark counts missing outcomes as failures. Requiring a score in both conditions leaves 641 pairs, with 26 and 24 complete recoveries. These intervals describe task variation for the recorded model mix. They cannot account for all sampling or scoring uncertainty.
+
+\heading{What the comparison cannot establish.}
+A model continuing a conversation after an error may need to undo an action, seek consent or tell the user what happened. Our controlled task asks for a single decision after the service prevented a change. The external feedback identifies an action, while our feedback names a rule. The benchmark has no matched menu in which stopping is the unique correct answer. We therefore use this retrospective comparison to examine the scope of the recovery claim. We do not pool these observations with the controlled results.
